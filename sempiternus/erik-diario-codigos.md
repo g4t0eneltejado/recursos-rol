@@ -26,14 +26,18 @@ porque los mensajes de la página 2 del tema no "ven" el estilo del primer mensa
 
 ## 1b. Primer mensaje, versión libreta que se abre (bloc)
 
-Libreta de bolsillo cerrada; al pasar el ratón la tapa gira hacia arriba sobre la espiral
-y deja ver la agenda con los fragmentos. En móvil/tablet (sin ratón) se ve ya abierta.
+Libreta de bolsillo de cartón gastado: etiqueta de cinta con el título, polaroid con clip,
+nota «resiste» bajo la goma, cerco de café, esquina doblada, pestañas y un post-it que asoman.
+Al pasar el ratón la tapa sube por encima de la espiral y cae por detrás, dejando ver la agenda.
+En móvil/tablet (sin ratón) se ve ya abierta.
 
 ```html
 <style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@main/sempiternus/erik-diario.css');</style>
 <div class="ejh"><div class="ejh-bloc">
 <div class="ejh-bloc-espiral"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
 <div class="ejh-bloc-agenda">
+<div class="ejh-bloc-pestanas"><span></span><span></span><span></span></div>
+<div class="ejh-bloc-postit">↑</div>
 <div class="ejh-agenda-cab">Fragmentos<span>E. J. H.</span></div>
 <ol class="ejh-agenda">
 <li><a href="URL_DEL_MENSAJE">título del fragmento</a><span>fecha incierta</span></li>
@@ -42,23 +46,22 @@ y deja ver la agenda con los fragmentos. En móvil/tablet (sin ratón) se ve ya 
 <div class="ejh-agenda-pie">no confíes en lo que no esté confirmado.</div>
 </div>
 <div class="ejh-bloc-tapa"><div class="ejh-tapa-goma"></div>
-<div class="ejh-tapa-img" style="background-image:url('URL_IMAGEN_300x300');"></div>
-<div class="ejh-tapa-titulo">lo que queda</div>
-<div class="ejh-tapa-sub">cuaderno de E. J. Hammerstad</div>
-<div class="ejh-tapa-aviso">si lo encuentras, devuélvelo. no lo leas.</div>
-<div class="ejh-bloc-pista">pasa el ratón para abrir</div>
+<div class="ejh-bloc-etiqueta"><b>lo que queda</b><span>E. J. H. · nº 3</span></div>
+<div class="ejh-bloc-foto"><div style="background-image:url('URL_IMAGEN');"></div><span>¿Lofoten?</span></div>
+<div class="ejh-bloc-nota">resiste</div>
+<div class="ejh-bloc-aviso">si lo encuentras, no lo leas.</div>
 </div>
 </div>
 <div class="ejh-creditos">plantilla por TU_NICK</div>
 </div>
 ```
 
-- La espiral lleva 16 `<span></span>` (una anilla cada uno); no los borres ni los separes en varias líneas.
-- Al abrirse, la tapa sube por encima de la libreta y cae por detrás (como un bloc de periodista).
-- Cada `<li>` es una línea de la agenda; el número (01, 02…) sale solo.
-- `<li class="tachado">` tacha esa entrada a boli rojo.
+- **Caché:** usa en el `@import` el código del último commit en vez de `@main` (p. ej. `recursos-rol@1a2b3c4/...`); `@main` puede tardar hasta 12 h en actualizarse.
+- La espiral lleva 16 `<span></span>` (una anilla cada uno), todos en la misma línea.
+- `URL_IMAGEN` va en la polaroid (sale en blanco y negro); el pie (`¿Lofoten?`), la etiqueta y la nota se pueden cambiar.
+- Pestañas (3 `<span>`) y post-it (`↑`): bórralos si no los quieres.
+- Cada `<li>` es una línea de la agenda; el número sale solo. `<li class="tachado">` la tacha en rojo.
 - Si hay más de ~15 fragmentos, la agenda hace scroll por dentro.
-- La frase de abajo (`ejh-agenda-pie`) y la pista de la tapa (`ejh-bloc-pista`) se pueden cambiar o borrar.
 
 ## 2. Cada recuerdo (una respuesta por fragmento)
 
