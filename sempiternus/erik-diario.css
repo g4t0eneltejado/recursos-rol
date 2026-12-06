@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap');
+/* ··························································
+   SEMPITERNUS · DIARIO DE ERIK J. HAMMERSTAD
+   Todo va con prefijo .ejh- para no chocar con el CSS del foro.
+   Se carga al principio de cada mensaje con una etiqueta style
+   que haga @import de este archivo vía cdn.jsdelivr.net (ver erik-diario-codigos.md).
+   ·························································· */
+.ejh {
+  --ejh-papel: #ebe5d6;
+  --ejh-papel-osc: #ddd5c2;
+  --ejh-tinta: #24221e;
+  --ejh-tinta-suave: #6d675b;
+  --ejh-rojo: #8e2f29;
+  --ejh-tapa: #16191d;
+  --ejh-tapa-borde: #2b3037;
+  max-width: 600px;
+  margin: 10px auto;
+  box-sizing: border-box;
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  color: var(--ejh-tinta);
+  text-align: left;
+}
+.ejh *, .ejh *::before, .ejh *::after { box-sizing: border-box; }
+/* Foroactivo mete <br> entre bloques: fuera, salvo dentro del texto */
+.ejh br { display: none; }
+.ejh-texto br, .ejh-margen br { display: block; content: ""; margin-top: .7em; }
+
+/* ───────── PORTADA ───────── */
+.ejh-tapa {
+  position: relative;
+  padding: 46px 40px 38px;
+  background: var(--ejh-tapa);
+  border: 1px solid var(--ejh-tapa-borde);
+  border-radius: 2px 10px 10px 2px;
+  box-shadow: inset 14px 0 0 #101215, inset 15px 0 0 #2b3037;
+  color: #cfd3d8;
+  text-align: center;
+}
+.ejh-tapa-goma { /* la goma elástica de la libreta */
+  position: absolute; top: 0; bottom: 0; right: 54px; width: 7px;
+  background: #0b0c0e; box-shadow: 1px 0 0 #2b3037;
+}
+.ejh-tapa-img {
+  width: 150px; height: 150px; margin: 0 auto 26px;
+  background-size: cover; background-position: center;
+  border: 1px solid #3a414a; filter: grayscale(1) contrast(1.05);
+}
+.ejh-tapa-titulo {
+  font-family: 'Special Elite', 'Courier New', monospace;
+  font-size: 40px; line-height: 1.05; letter-spacing: 2px;
+  color: #eef0f2; text-transform: lowercase;
+}
+.ejh-tapa-sub {
+  margin-top: 10px; font-size: 12px; letter-spacing: 4px;
+  text-transform: uppercase; color: #8a929c;
+}
+.ejh-tapa-aviso {
+  display: inline-block; margin-top: 26px; padding: 8px 14px;
+  border: 1px dashed #4a525c;
+  font-family: 'Caveat', cursive; font-size: 20px; color: #b9bfc6;
+  transform: rotate(-1.5deg);
+}
+
+/* Índice de fragmentos */
+.ejh-indice {
+  margin-top: 0; padding: 26px 34px 28px;
+  background: var(--ejh-papel);
+  border: 1px solid var(--ejh-papel-osc); border-top: 0;
+}
+.ejh-indice-tit {
+  font-family: 'Special Elite', monospace; font-size: 14px;
+  letter-spacing: 3px; text-transform: uppercase;
+  color: var(--ejh-rojo); margin-bottom: 12px;
+}
+.ejh-indice ol { margin: 0; padding: 0; list-style: none; counter-reset: ejh; }
+.ejh-indice li {
+  counter-increment: ejh;
+  display: flex; gap: 10px; align-items: baseline;
+  padding: 6px 0; border-bottom: 1px dotted #b9b19e; font-size: 14px;
+}
+.ejh-indice li::before {
+  content: counter(ejh, decimal-leading-zero);
+  font-family: 'Special Elite', monospace; color: var(--ejh-tinta-suave);
+}
+.ejh-indice li a { color: var(--ejh-tinta) !important; text-decoration: none; }
+.ejh-indice li a:hover { color: var(--ejh-rojo) !important; }
+.ejh-indice li span { margin-left: auto; font-size: 12px; color: var(--ejh-tinta-suave); white-space: nowrap; }
+
+/* ───────── FRAGMENTO (cada recuerdo) ───────── */
+.ejh-hoja {
+  position: relative;
+  padding: 34px 38px 34px 64px;
+  background:
+    linear-gradient(90deg, transparent 44px, rgba(142,47,41,.45) 44px, rgba(142,47,41,.45) 45px, transparent 45px),
+    repeating-linear-gradient(transparent 0 27px, rgba(80,95,120,.13) 27px 28px),
+    var(--ejh-papel);
+  border: 1px solid var(--ejh-papel-osc);
+  box-shadow: 0 1px 0 #c9c0aa, 0 3px 0 -1px var(--ejh-papel), 0 4px 0 -1px #c9c0aa;
+}
+.ejh-cab {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px;
+  padding-bottom: 12px; margin-bottom: 18px;
+  border-bottom: 1px solid var(--ejh-tinta);
+}
+.ejh-num {
+  font-family: 'Special Elite', monospace; font-size: 26px; line-height: 1;
+  color: var(--ejh-tinta);
+}
+.ejh-titulo {
+  flex: 1 1 200px;
+  font-family: 'Special Elite', monospace; font-size: 18px; text-transform: lowercase;
+}
+.ejh-datos {
+  display: flex; flex-wrap: wrap; gap: 4px 18px; width: 100%;
+  font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--ejh-tinta-suave);
+}
+.ejh-datos b { font-weight: 700; color: var(--ejh-tinta); }
+
+/* Certeza: clase c0 a c5 */
+.ejh-certeza::after { letter-spacing: 3px; color: var(--ejh-rojo); }
+.ejh-certeza.c0::after { content: "○○○○○"; }
+.ejh-certeza.c1::after { content: "●○○○○"; }
+.ejh-certeza.c2::after { content: "●●○○○"; }
+.ejh-certeza.c3::after { content: "●●●○○"; }
+.ejh-certeza.c4::after { content: "●●●●○"; }
+.ejh-certeza.c5::after { content: "●●●●●"; }
+
+.ejh-texto { font-size: 14.5px; line-height: 28px; text-align: justify; hyphens: auto; }
+.ejh-texto i, .ejh-texto em { color: #3d3a33; }
+
+/* Palabra tachada: se lee al pasar el ratón */
+.ejh-tachon {
+  padding: 0 2px; background: var(--ejh-tinta); color: transparent !important;
+  transition: color .25s, background .25s; cursor: help;
+}
+.ejh-tachon:hover { background: rgba(36,34,30,.12); color: var(--ejh-tinta) !important; }
+/* Palabra tachada a boli (se lee) */
+.ejh-raya { text-decoration: line-through; text-decoration-color: var(--ejh-rojo); text-decoration-thickness: 2px; }
+
+/* Nota al margen, escrita después */
+.ejh-margen {
+  margin: 22px 0 0 auto; max-width: 78%;
+  padding: 6px 0 4px 14px; border-left: 2px solid rgba(142,47,41,.55);
+  font-family: 'Caveat', cursive; font-size: 21px; line-height: 1.2;
+  color: #2c3e66; transform: rotate(-1deg);
+}
+
+/* Sello al pie */
+.ejh-pie { display: flex; justify-content: flex-end; margin-top: 24px; }
+.ejh-sello {
+  display: inline-block; padding: 4px 12px;
+  border: 2px solid currentColor; border-radius: 3px;
+  font-family: 'Special Elite', monospace; font-size: 13px; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--ejh-rojo);
+  transform: rotate(-4deg); opacity: .8;
+}
+.ejh-sello.ok   { color: #2f5a3a; }
+.ejh-sello.duda { color: #7a5a1c; }
+
+.ejh-creditos { margin-top: 8px; text-align: right; font-size: 10px; letter-spacing: 1px; color: #7c8088; }
+.ejh-creditos a { color: inherit !important; }
+
+@media (max-width: 560px) {
+  .ejh-tapa { padding: 36px 24px 30px; }
+  .ejh-tapa-titulo { font-size: 30px; }
+  .ejh-hoja { padding: 26px 20px 26px 50px; background-position: 0 0; }
+  .ejh-hoja { background:
+    linear-gradient(90deg, transparent 34px, rgba(142,47,41,.45) 34px, rgba(142,47,41,.45) 35px, transparent 35px),
+    repeating-linear-gradient(transparent 0 27px, rgba(80,95,120,.13) 27px 28px), var(--ejh-papel); }
+}
