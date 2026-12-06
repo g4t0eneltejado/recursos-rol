@@ -172,7 +172,7 @@
    En pantallas táctiles (sin ratón) se muestra ya abierta.      */
 .ejh-bloc {
   position: relative; width: 100%; max-width: 400px; height: 560px;
-  margin: 0 auto; perspective: 2200px; perspective-origin: 50% 0;
+  margin: 0 auto 26px; perspective: 2200px; perspective-origin: 50% 0;
   transform-style: preserve-3d;
 }
 /* espiral: un <span> por anilla. Cada anilla = agujero en el papel
@@ -265,8 +265,7 @@
     radial-gradient(90px 90px at 100% 100%, rgba(255,255,255,.06), transparent 70%),
     radial-gradient(70px 50px at 100% 0, rgba(255,255,255,.05), transparent 70%),
     /* grano del cartón */
-    repeating-radial-gradient(circle at 17% 23%, rgba(255,255,255,.025) 0 1px, transparent 1px 3px),
-    repeating-radial-gradient(circle at 71% 64%, rgba(0,0,0,.18) 0 1px, transparent 1px 4px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
     linear-gradient(160deg, #3a4048 0%, #2c3138 45%, #252a30 100%);
   border: 1px solid #1b1e22;
   box-shadow:
@@ -276,14 +275,6 @@
     0 10px 18px rgba(0,0,0,.4);
   color: #cfd3d8; text-align: left;
   transform: translateZ(1px) rotateX(0deg);
-}
-/* cerco de café + arañazo */
-.ejh-bloc-tapa::before {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background:
-    radial-gradient(circle at 78% 82%, transparent 0 43px, rgba(120,84,50,.28) 44px 46px, rgba(120,84,50,.10) 47px 49px, transparent 50px),
-    radial-gradient(circle at 76% 84%, transparent 0 40px, rgba(120,84,50,.12) 41px 42px, transparent 43px),
-    linear-gradient(118deg, transparent 0 calc(50% - 1px), rgba(255,255,255,.09) 50%, transparent calc(50% + 1px)) 22% 30% / 120px 40px no-repeat;
 }
 /* esquina doblada abajo a la derecha */
 .ejh-bloc-tapa::after {
@@ -302,7 +293,7 @@
 }
 /* etiqueta de cinta de carrocero */
 .ejh-bloc-etiqueta {
-  position: absolute; z-index: 2; top: 62px; left: 34px; width: 230px;
+  position: absolute; z-index: 2; top: 48px; left: 30px; width: 250px;
   padding: 12px 18px 10px;
   background:
     repeating-linear-gradient(90deg, rgba(0,0,0,.025) 0 2px, transparent 2px 5px),
@@ -313,72 +304,73 @@
 }
 .ejh-bloc-etiqueta b {
   display: block; font-weight: 400;
-  font-family: 'Permanent Marker', 'Caveat', cursive; font-size: 31px; line-height: 1.05;
+  font-family: 'Permanent Marker', 'Caveat', cursive; font-size: 23px; line-height: 1.1; white-space: nowrap;
   color: #191a1c; letter-spacing: .5px;
 }
 .ejh-bloc-etiqueta span {
   display: block; margin-top: 4px;
   font-family: 'Caveat', cursive; font-size: 19px; color: #24366a;
 }
-/* foto tipo polaroid con clip */
+.ejh-bloc-etiqueta s { text-decoration: none; position: relative; margin-right: 3px; }
+.ejh-bloc-etiqueta s::after { /* tachón a boli, varias pasadas */
+  content: ""; position: absolute; left: -3px; right: -3px; top: 48%; height: 6px; transform: rotate(-8deg);
+  background: linear-gradient(#24366a, #24366a) 0 0 / 100% 2px no-repeat,
+              linear-gradient(#24366a, #24366a) 0 4px / 100% 2px no-repeat;
+}
+/* trozos de celo (los usan la foto y la nota) */
+.ejh-bloc-foto::before, .ejh-bloc-foto::after, .ejh-bloc-nota::before {
+  content: ""; position: absolute; z-index: 2; width: 54px; height: 19px;
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.18), transparent 30% 70%, rgba(255,255,255,.12)),
+    rgba(226,214,168,.55);
+  box-shadow: 0 0 0 1px rgba(255,255,255,.06), 0 1px 1px rgba(0,0,0,.25);
+  clip-path: polygon(0 8%, 6% 0, 11% 10%, 16% 2%, 100% 0, 94% 14%, 100% 30%, 95% 50%, 100% 70%, 94% 88%, 100% 100%, 0 100%, 5% 84%, 0 62%, 6% 40%, 0 22%);
+}
+/* foto tipo polaroid pegada con celo */
 .ejh-bloc-foto {
-  position: absolute; z-index: 2; top: 178px; left: 58px;
-  width: 136px; padding: 8px 8px 30px;
+  position: absolute; z-index: 2; top: 162px; left: 32px;
+  width: 152px; padding: 8px 8px 30px;
   background: #ece9e1;
   box-shadow: 0 2px 5px rgba(0,0,0,.5);
   transform: rotate(4deg);
 }
+.ejh-bloc-foto::before { top: -8px; left: -18px; transform: rotate(-38deg); }
+.ejh-bloc-foto::after  { bottom: -6px; right: -16px; width: 44px; transform: rotate(-32deg); }
 .ejh-bloc-foto > div {
-  height: 120px; background: #777 center / cover no-repeat;
+  height: 134px; background: #777 center / cover no-repeat;
   filter: grayscale(1) sepia(.25) contrast(.95) brightness(.95);
 }
 .ejh-bloc-foto > span {
   position: absolute; left: 0; right: 0; bottom: 5px; text-align: center;
   font-family: 'Caveat', cursive; font-size: 17px; color: #2c3e66;
 }
-.ejh-bloc-foto::before { /* clip */
-  content: ""; position: absolute; top: -14px; left: 24px; width: 12px; height: 40px;
-  border: 2px solid #b9bfc5; border-radius: 6px;
-  box-shadow: 1px 1px 1px rgba(0,0,0,.45);
-  transform: rotate(-4deg);
-}
-.ejh-bloc-foto::after {
-  content: ""; position: absolute; top: -8px; left: 27px; width: 6px; height: 26px;
-  border: 2px solid #9aa1a8; border-bottom: 0; border-radius: 4px 4px 0 0;
-  transform: rotate(-4deg);
-}
-/* nota «resiste» bajo la goma */
+/* nota «resiste» pegada con celo solo por arriba, levantada por abajo */
 .ejh-bloc-nota {
-  position: absolute; z-index: 3; top: 300px; right: 34px; width: 104px;
-  padding: 8px 24px 10px 10px; text-align: left;
-  background: #ded7c4;
-  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 24px; line-height: 1; color: #1f2a44;
-  box-shadow: 0 1px 3px rgba(0,0,0,.45);
-  clip-path: polygon(0 3%, 100% 0, 98% 100%, 60% 96%, 30% 100%, 2% 97%);
-  transform: rotate(-7deg);
+  position: absolute; z-index: 3; top: 222px; left: 208px; width: 104px;
+  padding: 12px 8px 10px; text-align: center;
+  background: linear-gradient(180deg, #e2dbc8 0 70%, #d3cbb5);
+  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 25px; line-height: 1; color: #1f2a44;
+  box-shadow: 0 1px 2px rgba(0,0,0,.35), 2px 7px 8px -3px rgba(0,0,0,.6);
+  transform: rotate(-6deg) perspective(300px) rotateX(9deg);
+  transform-origin: 50% 0;
 }
-/* aviso escrito con boli plateado */
-.ejh-bloc-aviso {
-  position: absolute; z-index: 2; left: 34px; bottom: 34px; max-width: 190px;
-  font-family: 'Caveat', cursive; font-size: 19px; line-height: 1.1;
-  color: rgba(214,219,224,.72); transform: rotate(-3deg);
-}
-/* pestañas de colores y post-it que asoman */
-.ejh-bloc-pestanas { position: absolute; z-index: -1; top: 110px; left: 100%; }
+.ejh-bloc-nota::before { top: -9px; left: 22px; transform: rotate(-3deg); }
+/* segunda foto y segunda nota de la tapa (clase .otra) */
+.ejh-bloc-foto.otra { top: 352px; left: 186px; width: 144px; padding: 7px 7px 26px; transform: rotate(-5deg); }
+.ejh-bloc-foto.otra > div { height: 104px; }
+.ejh-bloc-foto.otra::before { top: -9px; left: 34px; width: 50px; transform: rotate(3deg); }
+.ejh-bloc-foto.otra::after { display: none; }
+.ejh-bloc-nota.otra { top: 428px; left: 42px; width: 104px; transform: rotate(4deg) perspective(300px) rotateX(9deg); }
+.ejh-bloc-nota.otra::before { left: 26px; transform: rotate(4deg); }
+/* pestañas de cartón con letras */
+.ejh-bloc-pestanas { position: absolute; z-index: -1; top: 96px; left: 100%; }
 .ejh-bloc-pestanas span {
-  display: block; width: 13px; height: 34px; margin-bottom: 46px;
+  display: block; width: 19px; height: 30px; margin-bottom: 34px; padding-left: 3px;
   border-radius: 0 3px 3px 0; box-shadow: 1px 1px 2px rgba(0,0,0,.35);
-  background: #b5443a;
+  background: linear-gradient(90deg, #a98b63, #b8996f);
+  font-family: 'Caveat', cursive; font-size: 17px; line-height: 30px; color: #2b241a;
 }
-.ejh-bloc-pestanas span:nth-child(2) { background: #c99a3a; margin-left: -2px; }
-.ejh-bloc-pestanas span:nth-child(3) { background: #5e7f98; }
-.ejh-bloc-postit {
-  position: absolute; z-index: -1; top: 100%; left: 64px; width: 54px; height: 28px; margin-top: -2px;
-  background: linear-gradient(#e9d56a, #e2cb58);
-  box-shadow: 0 2px 3px rgba(0,0,0,.35);
-  font-family: 'Caveat', cursive; font-size: 20px; line-height: 26px; text-align: center; color: #3a3320;
-  transform: rotate(-3deg);
-}
+.ejh-bloc-pestanas span:nth-child(2) { margin-left: -2px; background: linear-gradient(90deg, #9f8159, #b0916a); }
 .ejh-bloc::after { /* dorso de la tapa: cartón por dentro */
   content: ""; z-index: 3;
   background:
