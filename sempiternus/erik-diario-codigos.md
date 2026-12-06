@@ -28,7 +28,7 @@ porque los mensajes de la página 2 del tema no "ven" el estilo del primer mensa
 
 Libreta de bolsillo de cartón gastado con aire de notas de espía: etiqueta de cinta con el título
 y una inicial tachada, dos fotos y dos notas pegadas con celo,
-y pestañas de cartón con letras. Al pasar el ratón la tapa sube por encima de la espiral y cae por detrás,
+y pestañas de cartón. Al pasar el ratón la tapa sube por encima de la espiral y cae por detrás,
 dejando ver la agenda. En móvil/tablet (sin ratón) se ve ya abierta.
 
 ```html
@@ -36,15 +36,14 @@ dejando ver la agenda. En móvil/tablet (sin ratón) se ve ya abierta.
 <div class="ejh"><div class="ejh-bloc">
 <div class="ejh-bloc-espiral"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
 <div class="ejh-bloc-agenda">
-<div class="ejh-bloc-pestanas"><span>A</span><span>B</span><span>?</span></div>
-<div class="ejh-agenda-cab">Fragmentos<span>E. J. H.</span></div>
+<div class="ejh-bloc-pestanas"><span></span><span></span><span></span></div>
+<div class="ejh-agenda-cab">Recuerdos<span>E. J. H.</span></div>
 <ol class="ejh-agenda">
 <li><a href="URL_DEL_MENSAJE">título del fragmento</a><span>fecha incierta</span></li>
 <li class="tachado"><a href="URL_DEL_MENSAJE">fragmento que ya no cree cierto</a><span>¿?</span></li>
 </ol>
-<div class="ejh-agenda-pie">no confíes en lo que no esté confirmado.</div>
 </div>
-<div class="ejh-bloc-tapa"><div class="ejh-tapa-goma"></div>
+<div class="ejh-bloc-tapa">
 <div class="ejh-bloc-etiqueta"><b>lo que queda</b><span><s>A.</s> E. J. H. · nº 3</span></div>
 <div class="ejh-bloc-foto"><div style="background-image:url('URL_IMAGEN');"></div><span>¿Lofoten?</span></div>
 <div class="ejh-bloc-nota">resiste</div>
@@ -61,7 +60,7 @@ dejando ver la agenda. En móvil/tablet (sin ratón) se ve ya abierta.
 - **Fotos:** `URL_IMAGEN` (polaroid grande) y `URL_IMAGEN_3` (foto pequeña, clase `otra`); salen en blanco y negro. Los pies (`¿Lofoten?`, `¿quién?`) se cambian a mano.
 - **Notas:** `ejh-bloc-nota` («resiste») y `ejh-bloc-nota otra` (`7 3 · 1`); el texto es libre.
 - **Inicial tachada:** `<s>A.</s>` en la etiqueta; bórrala si no la quieres.
-- **Pestañas:** el texto de cada `<span>` (A, B, ?) es la letra que lleva.
+- **Pestañas:** van vacías; si quieres una letra en alguna, escríbela dentro de su `<span>`.
 - Cada `<li>` es una línea de la agenda; el número sale solo. `<li class="tachado">` la tacha en rojo.
 - Si hay más de ~15 fragmentos, la agenda hace scroll por dentro.
 
