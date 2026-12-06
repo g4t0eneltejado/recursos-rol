@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Reenie+Beanie&family=Special+Elite&display=swap');
 /* ··························································
    SEMPITERNUS · DIARIO DE ERIK J. HAMMERSTAD
    Todo va con prefijo .ejh- para no chocar con el CSS del foro.
@@ -125,15 +125,21 @@
 .ejh-certeza.c4::after { content: "●●●●○"; }
 .ejh-certeza.c5::after { content: "●●●●●"; }
 
-.ejh-texto { font-size: 14.5px; line-height: 28px; text-align: justify; hyphens: auto; }
-.ejh-texto i, .ejh-texto em { color: #3d3a33; }
+.ejh-texto {
+  font-family: 'Reenie Beanie', 'Caveat', cursive;
+  font-size: 25px; line-height: 28px; letter-spacing: .3px;
+  color: #1f2a44; /* tinta de boli azul oscuro */
+  text-align: left;
+}
+.ejh-texto b, .ejh-texto strong { font-weight: 400; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.ejh-texto i, .ejh-texto em { color: #3a4a70; }
 
 /* Palabra tachada: se lee al pasar el ratón */
 .ejh-tachon {
   padding: 0 2px; background: var(--ejh-tinta); color: transparent !important;
   transition: color .25s, background .25s; cursor: help;
 }
-.ejh-tachon:hover { background: rgba(36,34,30,.12); color: var(--ejh-tinta) !important; }
+.ejh-tachon:hover { background: rgba(36,34,30,.12); color: #1f2a44 !important; }
 /* Palabra tachada a boli (se lee) */
 .ejh-raya { text-decoration: line-through; text-decoration-color: var(--ejh-rojo); text-decoration-thickness: 2px; }
 
