@@ -3,6 +3,8 @@
 La línea `<style>…</style>` va **al principio de cada mensaje** (portada y cada fragmento),
 porque los mensajes de la página 2 del tema no "ven" el estilo del primer mensaje.
 
+> **Caché:** al cambiar este CSS, añade `?v=N` (subiendo el número) al final de la URL del `@import` en los mensajes, o los navegadores seguirán usando la versión vieja hasta 7 días.
+
 ## 1. Primer mensaje (portada + índice)
 
 ```html
@@ -30,7 +32,7 @@ y deja ver la agenda con los fragmentos. En móvil/tablet (sin ratón) se ve ya 
 ```html
 <style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@main/sempiternus/erik-diario.css');</style>
 <div class="ejh"><div class="ejh-bloc">
-<div class="ejh-bloc-espiral"></div>
+<div class="ejh-bloc-espiral"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
 <div class="ejh-bloc-agenda">
 <div class="ejh-agenda-cab">Fragmentos<span>E. J. H.</span></div>
 <ol class="ejh-agenda">
@@ -51,6 +53,8 @@ y deja ver la agenda con los fragmentos. En móvil/tablet (sin ratón) se ve ya 
 </div>
 ```
 
+- La espiral lleva 16 `<span></span>` (una anilla cada uno); no los borres ni los separes en varias líneas.
+- Al abrirse, la tapa sube por encima de la libreta y cae por detrás (como un bloc de periodista).
 - Cada `<li>` es una línea de la agenda; el número (01, 02…) sale solo.
 - `<li class="tachado">` tacha esa entrada a boli rojo.
 - Si hay más de ~15 fragmentos, la agenda hace scroll por dentro.
