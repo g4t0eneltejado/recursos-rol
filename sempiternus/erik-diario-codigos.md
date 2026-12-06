@@ -22,6 +22,40 @@ porque los mensajes de la página 2 del tema no "ven" el estilo del primer mensa
 </div>
 ```
 
+## 1b. Primer mensaje, versión libreta que se abre (bloc)
+
+Libreta de bolsillo cerrada; al pasar el ratón la tapa gira hacia arriba sobre la espiral
+y deja ver la agenda con los fragmentos. En móvil/tablet (sin ratón) se ve ya abierta.
+
+```html
+<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@main/sempiternus/erik-diario.css');</style>
+<div class="ejh"><div class="ejh-bloc">
+<div class="ejh-bloc-espiral"></div>
+<div class="ejh-bloc-agenda">
+<div class="ejh-agenda-cab">Fragmentos<span>E. J. H.</span></div>
+<ol class="ejh-agenda">
+<li><a href="URL_DEL_MENSAJE">título del fragmento</a><span>fecha incierta</span></li>
+<li class="tachado"><a href="URL_DEL_MENSAJE">fragmento que ya no cree cierto</a><span>¿?</span></li>
+</ol>
+<div class="ejh-agenda-pie">no confíes en lo que no esté confirmado.</div>
+</div>
+<div class="ejh-bloc-tapa"><div class="ejh-tapa-goma"></div>
+<div class="ejh-tapa-img" style="background-image:url('URL_IMAGEN_300x300');"></div>
+<div class="ejh-tapa-titulo">lo que queda</div>
+<div class="ejh-tapa-sub">cuaderno de E. J. Hammerstad</div>
+<div class="ejh-tapa-aviso">si lo encuentras, devuélvelo. no lo leas.</div>
+<div class="ejh-bloc-pista">pasa el ratón para abrir</div>
+</div>
+</div>
+<div class="ejh-creditos">plantilla por TU_NICK</div>
+</div>
+```
+
+- Cada `<li>` es una línea de la agenda; el número (01, 02…) sale solo.
+- `<li class="tachado">` tacha esa entrada a boli rojo.
+- Si hay más de ~15 fragmentos, la agenda hace scroll por dentro.
+- La frase de abajo (`ejh-agenda-pie`) y la pista de la tapa (`ejh-bloc-pista`) se pueden cambiar o borrar.
+
 ## 2. Cada recuerdo (una respuesta por fragmento)
 
 ```html
