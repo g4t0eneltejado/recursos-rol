@@ -166,7 +166,118 @@
 .ejh-creditos { margin-top: 8px; text-align: right; font-size: 10px; letter-spacing: 1px; color: #7c8088; }
 .ejh-creditos a { color: inherit !important; }
 
+/* ───────── BLOC: portada que se abre hacia arriba ─────────
+   Libreta de bolsillo cerrada; al pasar el ratón la tapa gira
+   sobre la espiral de arriba y deja ver la agenda de fragmentos.
+   En pantallas táctiles (sin ratón) se muestra ya abierta.      */
+.ejh-bloc {
+  position: relative; width: 100%; max-width: 400px; height: 560px;
+  margin: 0 auto; perspective: 1600px;
+}
+/* espiral */
+.ejh-bloc-espiral {
+  position: absolute; z-index: 5; top: 0; left: 14px; right: 14px; height: 26px;
+  background: radial-gradient(circle at 50% 55%, transparent 0 5px, #9aa1a9 5.5px 7.5px, transparent 8px) 0 0 / 22px 26px repeat-x;
+  filter: drop-shadow(0 1px 1px rgba(0,0,0,.45));
+  pointer-events: none;
+}
+/* hojas de debajo: la agenda */
+.ejh-bloc-agenda {
+  position: absolute; z-index: 1; top: 13px; left: 0; right: 0; bottom: 0;
+  padding: 34px 26px 22px 58px;
+  background:
+    linear-gradient(90deg, transparent 42px, rgba(142,47,41,.45) 42px 43px, transparent 43px),
+    repeating-linear-gradient(transparent 0 27px, rgba(80,95,120,.16) 27px 28px) 0 34px / 100% 100% no-repeat,
+    var(--ejh-papel);
+  border: 1px solid var(--ejh-papel-osc); border-radius: 3px 3px 4px 4px;
+  /* grosor de las hojas por abajo */
+  box-shadow: 0 2px 0 -1px var(--ejh-papel), 0 3px 0 -1px #c9c0aa,
+              0 5px 0 -2px var(--ejh-papel), 0 6px 0 -2px #c9c0aa,
+              0 10px 18px rgba(0,0,0,.35);
+  display: flex; flex-direction: column;
+}
+.ejh-agenda-cab {
+  display: flex; justify-content: space-between; align-items: baseline;
+  height: 28px; margin-bottom: 0;
+  font-family: 'Special Elite', monospace; font-size: 14px; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--ejh-rojo);
+}
+.ejh-agenda-cab span { font-family: 'Caveat', cursive; font-size: 19px; letter-spacing: 0; text-transform: none; color: #2c3e66; }
+.ejh-agenda {
+  flex: 1; overflow-y: auto; margin: 0 0 0 -48px; padding: 0 4px 0 48px; list-style: none;
+  counter-reset: ejhag; scrollbar-width: thin; scrollbar-color: #b9ae94 transparent;
+}
+.ejh-agenda li {
+  counter-increment: ejhag; position: relative;
+  display: flex; align-items: baseline; gap: 8px;
+  height: 28px; line-height: 28px; white-space: nowrap;
+}
+.ejh-agenda li::before {
+  content: counter(ejhag, decimal-leading-zero);
+  position: absolute; left: -44px; width: 26px; text-align: right;
+  font-family: 'Special Elite', monospace; font-size: 13px; color: var(--ejh-tinta-suave);
+}
+.ejh-agenda a {
+  flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis;
+  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 24px;
+  color: #1f2a44 !important; text-decoration: none !important;
+}
+.ejh-agenda a:hover { text-decoration: underline !important; text-decoration-color: var(--ejh-rojo) !important; }
+.ejh-agenda li > span {
+  margin-left: auto; flex: none;
+  font-family: 'Caveat', cursive; font-size: 17px; color: var(--ejh-tinta-suave);
+}
+.ejh-agenda li.tachado a { text-decoration: line-through !important; text-decoration-color: var(--ejh-rojo) !important; text-decoration-thickness: 2px !important; }
+.ejh-agenda-pie {
+  height: 28px; line-height: 28px; text-align: right;
+  font-family: 'Caveat', cursive; font-size: 18px; color: #2c3e66; transform: rotate(-1deg);
+}
+/* tapa */
+.ejh-bloc-tapa {
+  position: absolute; z-index: 3; top: 13px; left: 0; right: 0; bottom: 0;
+  padding: 50px 30px 30px;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.04), transparent 40%),
+    var(--ejh-tapa);
+  border: 1px solid var(--ejh-tapa-borde); border-radius: 3px 3px 6px 6px;
+  box-shadow: inset 0 14px 0 #101215, inset 0 15px 0 #2b3037, 0 10px 18px rgba(0,0,0,.35);
+  color: #cfd3d8; text-align: center;
+  transform-origin: 50% 0;
+  transform: rotateX(0deg);
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  transition: transform .9s cubic-bezier(.55,.05,.3,1), box-shadow .9s;
+}
+.ejh-bloc-tapa .ejh-tapa-goma { /* goma elástica, aquí horizontal */
+  top: auto; bottom: 70px; left: 0; right: 0; width: auto; height: 7px;
+  box-shadow: 0 1px 0 #2b3037;
+}
+.ejh-bloc-tapa .ejh-tapa-img { width: 140px; height: 140px; margin-bottom: 22px; }
+.ejh-bloc-tapa .ejh-tapa-titulo { font-size: 36px; }
+.ejh-bloc-tapa .ejh-tapa-aviso { margin-top: 20px; }
+.ejh-bloc-pista {
+  position: absolute; left: 0; right: 0; bottom: 18px;
+  font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: #59616b;
+}
+/* abrir */
+.ejh-bloc:hover .ejh-bloc-tapa,
+.ejh-bloc:focus-within .ejh-bloc-tapa {
+  transform: rotateX(-180deg);
+  box-shadow: inset 0 14px 0 #101215, inset 0 15px 0 #2b3037, 0 0 0 rgba(0,0,0,0);
+}
+.ejh-bloc:hover .ejh-bloc-tapa { pointer-events: none; }
+/* sin ratón (móvil/tablet): abierta directamente */
+@media (hover: none) {
+  .ejh-bloc-tapa { display: none; }
+}
+
 @media (max-width: 560px) {
+  .ejh-bloc { height: 520px; }
+  .ejh-bloc-agenda { padding-left: 50px; padding-right: 16px; background:
+    linear-gradient(90deg, transparent 36px, rgba(142,47,41,.45) 36px 37px, transparent 37px),
+    repeating-linear-gradient(transparent 0 27px, rgba(80,95,120,.16) 27px 28px) 0 34px / 100% 100% no-repeat,
+    var(--ejh-papel); }
+  .ejh-agenda { margin-left: -40px; padding-left: 40px; }
+  .ejh-agenda li::before { left: -38px; width: 22px; }
   .ejh-tapa { padding: 36px 24px 30px; }
   .ejh-tapa-titulo { font-size: 30px; }
   .ejh-hoja { padding: 26px 20px 26px 50px; background-position: 0 0; }
