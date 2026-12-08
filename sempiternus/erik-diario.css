@@ -104,13 +104,13 @@
   border-bottom: 1px solid rgba(31,42,68,.55);
 }
 .ejh-num {
-  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 36px; line-height: 1;
-  color: #1f2a44;
+  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 30px; line-height: 1;
+  color: var(--ejh-rojo);
 }
 .ejh-titulo {
   flex: 1 1 200px;
-  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 32px; line-height: 1.05;
-  color: #1f2a44; transform: rotate(-.6deg);
+  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 29px; line-height: 1.05;
+  color: var(--ejh-rojo); transform: rotate(-.6deg);
 }
 .ejh-titulo b { font-weight: 400; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 /* Fecha, hora y lugar: apuntados a mano, sin formulario.
@@ -143,6 +143,18 @@
 .ejh-tachon:hover { background: rgba(36,34,30,.12); color: #1f2a44 !important; }
 /* Palabra tachada a boli (se lee) */
 .ejh-raya { text-decoration: line-through; text-decoration-color: var(--ejh-corr); text-decoration-thickness: 2px; }
+
+/* Subrayado a boli rojo, trazo a mano algo irregular.
+   .ejh-subr (una raya) · .ejh-subr.doble (dos rayas) */
+.ejh-subr {
+  padding-bottom: .12em;
+  background: no-repeat 0 100% / 100% .4em url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M1 6.2 C 18 4.6, 40 7.4, 62 5.4 S 90 5.2, 99 4.1' fill='none' stroke='%23b0362c' stroke-width='1.7' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.ejh-subr.doble {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M1 4.4 C 18 3.2, 40 5.6, 62 3.9 S 90 3.8, 99 2.9 M3 8.6 C 22 7.2, 46 9.3, 68 7.8 S 92 7.9, 98 7.1' fill='none' stroke='%23b0362c' stroke-width='1.5' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
+  background-size: 100% .55em;
+}
 
 /* Correcciones: lo que escribe al releer, con otra tinta (rojo).
    Puede ir en medio del texto o del título, p. ej. tras una .ejh-raya */
