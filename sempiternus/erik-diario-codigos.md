@@ -71,7 +71,7 @@ dejando ver la agenda. En móvil/tablet (sin ratón) se ve ya abierta.
 <div class="ejh"><div class="ejh-hoja">
 <div class="ejh-cab"><div class="ejh-num">01</div><div class="ejh-titulo">título del recuerdo</div>
 <div class="ejh-datos"><span>14.07.2026, 0214, apartamento de Bergen</span></div></div>
-<div class="ejh-texto">Texto del recuerdo. Puedes usar <span class="ejh-tachon">palabras tapadas</span> que se leen al pasar el ratón, o corregir algo al releer: <span class="ejh-raya">izquierdo</span> <span class="ejh-corr">derecho</span>.
+<div class="ejh-texto">Texto del recuerdo. Puedes usar <span class="ejh-tachon">palabras tapadas</span> que se leen al pasar el ratón, o <span class="ejh-subr">subrayar</span> y corregir algo al releer: <span class="ejh-raya">izquierdo</span> <span class="ejh-corr">derecho</span>.
 
 Los saltos de línea normales funcionan como párrafos (no dejes uno justo después de abrir ni antes de cerrar este div).</div>
 <div class="ejh-margen"><span class="ejh-cuando">releído, 14/12</span>nota escrita más tarde, al margen</div>
@@ -80,6 +80,7 @@ Los saltos de línea normales funcionan como párrafos (no dejes uno justo despu
 
 ### Piezas opcionales
 - **Fecha, hora y lugar** (`ejh-datos`): texto libre a mano. Todo en un `<span>` se escribe tal cual; si separas cada dato en su `<span>`, sale un guion entre ellos.
+- **Subrayado en rojo** (trazo a mano): `<span class="ejh-subr">…</span>` · doble raya: `<span class="ejh-subr doble">…</span>`. Funciona en el texto y en el título.
 - **Correcciones al releer** (tinta roja): `<span class="ejh-raya">lo viejo</span> <span class="ejh-corr">lo nuevo</span>`. Funciona en el texto y en el título.
 - **Nota al margen**: también en rojo, escrita al releer. `<span class="ejh-cuando">…</span>` es la fecha de la relectura (opcional).
 - **Nota al margen**: bórrala si no la quieres en ese fragmento.
