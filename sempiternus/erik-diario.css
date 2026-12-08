@@ -101,21 +101,23 @@
 .ejh-cab {
   display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px;
   padding-bottom: 12px; margin-bottom: 18px;
-  border-bottom: 1px solid var(--ejh-tinta);
+  border-bottom: 1px solid rgba(31,42,68,.55);
 }
 .ejh-num {
-  font-family: 'Special Elite', monospace; font-size: 26px; line-height: 1;
-  color: var(--ejh-tinta);
+  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 36px; line-height: 1;
+  color: #1f2a44;
 }
 .ejh-titulo {
   flex: 1 1 200px;
-  font-family: 'Special Elite', monospace; font-size: 18px; text-transform: lowercase;
+  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 32px; line-height: 1.05;
+  color: #1f2a44; transform: rotate(-.6deg);
 }
+.ejh-titulo b { font-weight: 400; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 /* Fecha, hora y lugar: apuntados a mano, sin formulario.
    Cada dato en su <span>; se separan solos con un guion y van un poco torcidos. */
 .ejh-datos {
   width: 100%; margin-top: 6px;
-  font-family: 'Caveat', cursive; font-size: 21px; line-height: 1.25;
+  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 24px; line-height: 1.2;
   color: #3a4560; /* boli azul, más flojo que el texto */
 }
 .ejh-datos span { display: inline-block; transform: rotate(-1.2deg); }
