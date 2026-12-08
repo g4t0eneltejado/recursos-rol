@@ -104,12 +104,12 @@
   border-bottom: 1px solid rgba(31,42,68,.55);
 }
 .ejh-num {
-  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 30px; line-height: 1;
+  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 40px; line-height: 1;
   color: var(--ejh-rojo);
 }
 .ejh-titulo {
   flex: 1 1 200px;
-  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 29px; line-height: 1.05;
+  font-family: 'Reenie Beanie', 'Caveat', cursive; font-size: 36px; line-height: 1.05;
   color: var(--ejh-rojo); transform: rotate(-.6deg);
 }
 .ejh-titulo b { font-weight: 400; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
