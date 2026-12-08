@@ -70,19 +70,17 @@ dejando ver la agenda. En móvil/tablet (sin ratón) se ve ya abierta.
 <style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@main/sempiternus/erik-diario.css');</style>
 <div class="ejh"><div class="ejh-hoja">
 <div class="ejh-cab"><div class="ejh-num">01</div><div class="ejh-titulo">título del recuerdo</div>
-<div class="ejh-datos"><span>¿marzo? ¿2019?</span><span>las 3 y algo de la madrugada</span><span>Lisboa, cerca del río</span></div></div>
+<div class="ejh-datos"><span>14.07.2026, 0214, apartamento de Bergen</span></div></div>
 <div class="ejh-texto">Texto del recuerdo. Puedes usar <span class="ejh-tachon">palabras tapadas</span> que se leen al pasar el ratón, o corregir algo al releer: <span class="ejh-raya">izquierdo</span> <span class="ejh-corr">derecho</span>.
 
 Los saltos de línea normales funcionan como párrafos (no dejes uno justo después de abrir ni antes de cerrar este div).</div>
 <div class="ejh-margen"><span class="ejh-cuando">releído, 14/12</span>nota escrita más tarde, al margen</div>
-<div class="ejh-pie"><span class="ejh-sello">sin verificar</span></div>
 </div></div>
 ```
 
 ### Piezas opcionales
-- **Fecha, hora y lugar** (`ejh-datos`): texto libre a mano, cada dato en su `<span>`; el guion entre ellos sale solo. Puedes poner uno, dos o tres.
+- **Fecha, hora y lugar** (`ejh-datos`): texto libre a mano. Todo en un `<span>` se escribe tal cual; si separas cada dato en su `<span>`, sale un guion entre ellos.
 - **Correcciones al releer** (tinta roja): `<span class="ejh-raya">lo viejo</span> <span class="ejh-corr">lo nuevo</span>`. Funciona en el texto y en el título.
 - **Nota al margen**: también en rojo, escrita al releer. `<span class="ejh-cuando">…</span>` es la fecha de la relectura (opcional).
-- **Sello**: `ejh-sello` (rojo) · `ejh-sello ok` (verde, p. ej. "confirmado") · `ejh-sello duda` (ocre, p. ej. "¿falso?"). El texto lo eliges tú.
-- **Nota al margen** y **sello**: bórralos si no los quieres en ese fragmento.
+- **Nota al margen**: bórrala si no la quieres en ese fragmento.
 - **Tachones**: `<span class="ejh-tachon">…</span>` (tapado, se lee al pasar el ratón) · `<span class="ejh-raya">…</span>` (tachado en rojo).
