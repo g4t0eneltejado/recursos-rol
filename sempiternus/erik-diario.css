@@ -11,6 +11,7 @@
   --ejh-tinta: #24221e;
   --ejh-tinta-suave: #6d675b;
   --ejh-rojo: #8e2f29;
+  --ejh-corr: #b0362c; /* tinta roja de las correcciones al releer */
   --ejh-tapa: #16191d;
   --ejh-tapa-borde: #2b3037;
   max-width: 600px;
@@ -110,20 +111,18 @@
   flex: 1 1 200px;
   font-family: 'Special Elite', monospace; font-size: 18px; text-transform: lowercase;
 }
+/* Fecha, hora y lugar: apuntados a mano, sin formulario.
+   Cada dato en su <span>; se separan solos con un guion y van un poco torcidos. */
 .ejh-datos {
-  display: flex; flex-wrap: wrap; gap: 4px 18px; width: 100%;
-  font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--ejh-tinta-suave);
+  width: 100%; margin-top: 6px;
+  font-family: 'Caveat', cursive; font-size: 21px; line-height: 1.25;
+  color: #3a4560; /* boli azul, más flojo que el texto */
 }
-.ejh-datos b { font-weight: 700; color: var(--ejh-tinta); }
-
-/* Certeza: clase c0 a c5 */
-.ejh-certeza::after { letter-spacing: 3px; color: var(--ejh-rojo); }
-.ejh-certeza.c0::after { content: "○○○○○"; }
-.ejh-certeza.c1::after { content: "●○○○○"; }
-.ejh-certeza.c2::after { content: "●●○○○"; }
-.ejh-certeza.c3::after { content: "●●●○○"; }
-.ejh-certeza.c4::after { content: "●●●●○"; }
-.ejh-certeza.c5::after { content: "●●●●●"; }
+.ejh-datos span { display: inline-block; transform: rotate(-1.2deg); }
+.ejh-datos span:nth-child(2) { transform: rotate(.8deg) translateY(2px); }
+.ejh-datos span:nth-child(3) { transform: rotate(-.4deg) translateY(-1px); }
+.ejh-datos span + span::before { content: "—"; margin: 0 9px; opacity: .55; }
+.ejh-datos b { font-weight: 400; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
 .ejh-texto {
   font-family: 'Reenie Beanie', 'Caveat', cursive;
@@ -141,15 +140,25 @@
 }
 .ejh-tachon:hover { background: rgba(36,34,30,.12); color: #1f2a44 !important; }
 /* Palabra tachada a boli (se lee) */
-.ejh-raya { text-decoration: line-through; text-decoration-color: var(--ejh-rojo); text-decoration-thickness: 2px; }
+.ejh-raya { text-decoration: line-through; text-decoration-color: var(--ejh-corr); text-decoration-thickness: 2px; }
 
-/* Nota al margen, escrita después */
+/* Correcciones: lo que escribe al releer, con otra tinta (rojo).
+   Puede ir en medio del texto o del título, p. ej. tras una .ejh-raya */
+.ejh-corr {
+  display: inline-block; margin: 0 2px;
+  font-family: 'Caveat', cursive; font-size: .95em; line-height: 1; font-weight: 500;
+  text-transform: none; letter-spacing: 0;
+  color: var(--ejh-corr); transform: rotate(-3deg) translateY(-6px);
+}
+
+/* Nota al margen, escrita después: misma tinta que las correcciones */
 .ejh-margen {
   margin: 22px 0 0 auto; max-width: 78%;
-  padding: 6px 0 4px 14px; border-left: 2px solid rgba(142,47,41,.55);
+  padding: 6px 0 4px 14px; border-left: 2px solid var(--ejh-corr);
   font-family: 'Caveat', cursive; font-size: 21px; line-height: 1.2;
-  color: #2c3e66; transform: rotate(-1deg);
+  color: var(--ejh-corr); transform: rotate(-1deg);
 }
+.ejh-margen .ejh-cuando { display: block; font-size: 16px; opacity: .75; }
 
 /* Sello al pie */
 .ejh-pie { display: flex; justify-content: flex-end; margin-top: 24px; }
