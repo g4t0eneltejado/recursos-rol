@@ -2,14 +2,14 @@
 
 Plantilla para el foro **Don't think twice**: créditos de apertura estilo *Drive*, con imagen de cabecera, título en neón, datos del tema en línea de taxímetro y mensajes de radiotaxi. Siempre oscura.
 
-CSS: [`dtt/jz.css`](jz.css), cargado desde jsDelivr con la versión fijada al commit `02358ad` (así nunca sirve copias viejas de caché).
+CSS: [`dtt/jz.css`](jz.css), cargado desde jsDelivr con la versión fijada al commit `3976a69` (así nunca sirve copias viejas de caché).
 
 ---
 
 ## Plantilla
 
 ```html
-<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@02358ad/dtt/jz.css');</style><div class="jz"><div class="jz-h" style="background-image:url('https://yourimageshare.com/ib/BcMJxwRRvm.png')">Night Crawler</div><div class="jz-m">FECHA / HORA / LUGAR / con PERSONAJE</div><div class="jz-t">TEXTO DEL POST AQUÍ.
+<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@3976a69/dtt/jz.css');</style><div class="jz"><div class="jz-h" style="background-image:url('https://yourimageshare.com/ib/BcMJxwRRvm.png')">Night Crawler</div><div class="jz-m">FECHA / HORA / LUGAR / con PERSONAJE</div><div class="jz-t">TEXTO DEL POST AQUÍ.
 
 [b]—Diálogo.[/b]</div></div>
 ```
