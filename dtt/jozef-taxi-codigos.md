@@ -1,6 +1,6 @@
 # Józef "Mike" Rutkowski · plantilla de post
 
-Plantilla para el foro **Don't think twice**: estilo neo negro tipo *Drive*, con cabecera de cine, taxímetro con los datos del tema y radio de la centralita. Se adapta al modo claro y oscuro del foro (usa sus variables oficiales).
+Plantilla para el foro **Don't think twice**: créditos de apertura estilo *Drive*, con atardecer neón, el nombre en rosa y los datos del tema en una línea de taxímetro. Siempre oscura, esté el foro en modo claro u oscuro.
 
 CSS: `dtt/jozef-taxi.css`
 
@@ -8,22 +8,23 @@ CSS: `dtt/jozef-taxi.css`
 
 ## Plantilla completa
 
-Copia esto en el post. Cambia lo que va en MAYÚSCULAS.
+Copia esto en el post. Cambia lo que va en MAYÚSCULAS. Va todo en una línea a propósito: el foro convierte los saltos de línea del código en huecos en blanco.
 
 ```html
-<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@main/dtt/jozef-taxi.css');</style>
-<div class="jzf"><div class="jzf-film" style="background-image:url('URL_DE_LA_IMAGEN');"><span class="jzf-name">Mike Rutkowski</span></div><div class="jzf-meter"><div><b>Tarifa</b> FECHA</div><div><b>Hora</b> HORA</div><div><b>Origen</b> LUGAR</div><div><b>Pasajero</b> PERSONAJE</div></div><div class="jzf-body">
-
-TEXTO DEL POST AQUÍ.
-
-</div><div class="jzf-credits"><span>Unit 47 · Sydney NSW</span><span>con: PERSONAJE</span></div></div>
+<style>@import url('https://fonts.googleapis.com/css2?family=Mr+Dafoe&family=Share+Tech+Mono&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap');@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@main/dtt/jozef-taxi.css');</style><div class="jzf"><div class="jzf-film"><span class="jzf-name">Mike Rutkowski</span></div><div class="jzf-meter"><span>FECHA</span><span>HORA</span><span>LUGAR</span><span>con PERSONAJE</span></div><div class="jzf-body">TEXTO DEL POST AQUÍ.</div><div class="jzf-credits">— Unit 47 —</div></div>
 ```
 
-**Imagen de cabecera:** horizontal, mínimo 560×170 px. Queda mejor oscura y nocturna (luces de ciudad, interior del coche…).
+**Cabecera:** sin imagen sale un atardecer neón de morado a rosa. Para poner foto, cambia `<div class="jzf-film">` por:
 
-**Taxímetro:** Tarifa = fecha del rol, Hora = hora en el rol, Origen = lugar, Pasajero = con quién rolea. Puedes cambiar las etiquetas (por ejemplo, *Destino* en vez de *Origen*).
+```html
+<div class="jzf-film" style="background-image:url('URL_DE_LA_IMAGEN');">
+```
 
-**Créditos:** la parte de la izquierda es la "licencia" del taxi; la derecha, con quién rolea. Admite enlace: `con: <a href="LINK">Nombre</a>`.
+La foto se ve con un filtro de atardecer por encima. Queda mejor horizontal (mínimo 560×180 px) y nocturna.
+
+**Taxímetro:** cada `<span>` es un dato y los puntos ámbar se ponen solos. Puedes quitar o añadir datos.
+
+**Texto:** dentro del texto sí puedes usar saltos de línea normales para separar párrafos.
 
 ---
 
@@ -41,7 +42,7 @@ Pensamientos:
 <span class="jzf-think">Pensamiento.</span>
 ```
 
-Diálogo de otro personaje (color de acento del foro):
+Diálogo de otro personaje (ámbar suave):
 
 ```html
 <span class="jzf-other">"Diálogo."</span>
@@ -59,4 +60,4 @@ Radio de la centralita (con un piloto ámbar que parpadea):
 
 Si el foro sigue mostrando la versión antigua después de editar el CSS, purga la caché visitando: `https://purge.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@main/dtt/jozef-taxi.css`
 
-El rosa y el ámbar se mezclan con el color de texto del foro, así que en modo claro salen algo más oscuros para que se lean bien.
+Las fuentes (Mr Dafoe, Share Tech Mono y Cormorant Garamond) se cargan desde la primera línea del código del post. Si las quitas, el nombre sale en otra letra.
