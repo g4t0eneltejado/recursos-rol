@@ -1,63 +1,25 @@
 # Józef "Mike" Rutkowski · plantilla de post
 
-Plantilla para el foro **Don't think twice**: créditos de apertura estilo *Drive*, con atardecer neón, el nombre en rosa y los datos del tema en una línea de taxímetro. Siempre oscura, esté el foro en modo claro u oscuro.
-
-CSS: `dtt/jozef-taxi.css`
+Plantilla única para el foro **Don't think twice**: créditos de apertura estilo *Drive*, con GIF de cabecera, nombre en neón y datos del tema en línea de taxímetro. Siempre oscura y con el CSS dentro (no depende de ningún archivo externo).
 
 ---
 
-## Plantilla completa
-
-Copia esto en el post. Cambia lo que va en MAYÚSCULAS. Va todo en una línea a propósito: el foro convierte los saltos de línea del código en huecos en blanco.
+## Plantilla
 
 ```html
-<style>@import url('https://fonts.googleapis.com/css2?family=Mr+Dafoe&family=Share+Tech+Mono&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap');@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@main/dtt/jozef-taxi.css');</style><div class="jzf"><div class="jzf-film"><span class="jzf-name">Mike Rutkowski</span></div><div class="jzf-meter"><span>FECHA</span><span>HORA</span><span>LUGAR</span><span>con PERSONAJE</span></div><div class="jzf-body">TEXTO DEL POST AQUÍ.</div><div class="jzf-credits">— Unit 47 —</div></div>
-```
+<style>@import url('https://fonts.googleapis.com/css2?family=Mr+Dafoe&family=Share+Tech+Mono&family=Cormorant+Garamond:wght@500;700&display=swap');.jz{--c:#7DAFB8;max-width:560px;margin:auto;padding-bottom:24px;background:#141218!important;color:#cfc9d6!important;font:500 16px/1.7 'Cormorant Garamond',serif!important;text-align:justify}.jz-h{height:190px;display:flex;align-items:center;justify-content:center;background:center/cover;box-shadow:inset 0 -70px 50px #141218,inset 0 50px 40px #0008}.jz-h span{font:58px 'Mr Dafoe',cursive;color:var(--c);text-shadow:0 0 6px var(--c),0 0 30px var(--c)}.jz-m{padding:12px 0 20px;text-align:center;font:11px 'Share Tech Mono',monospace;letter-spacing:3px;text-transform:uppercase;color:#8d8599}.jz-t{padding:0 32px}.jz b,.jz strong{color:var(--c);text-shadow:0 0 6px var(--c)}</style><div class="jz"><div class="jz-h" style="background-image:url('https://i.pinimg.com/originals/31/96/13/319613636fa3914013b45390ff505bcc.gif')"><span>Mike Rutkowski</span></div><div class="jz-m">FECHA · HORA · LUGAR · con PERSONAJE</div><div class="jz-t">TEXTO DEL POST AQUÍ.
 
-**Cabecera:** sin imagen sale un atardecer neón de morado a rosa. Para poner foto, cambia `<div class="jzf-film">` por:
-
-```html
-<div class="jzf-film" style="background-image:url('URL_DE_LA_IMAGEN');">
-```
-
-La foto se ve con un filtro de atardecer por encima. Queda mejor horizontal (mínimo 560×180 px) y nocturna.
-
-**Taxímetro:** cada `<span>` es un dato y los puntos ámbar se ponen solos. Puedes quitar o añadir datos.
-
-**Texto:** dentro del texto sí puedes usar saltos de línea normales para separar párrafos.
-
----
-
-## Códigos para dentro del texto
-
-Diálogo de Mike (rosa neón):
-
-```html
-<span class="jzf-say">"Diálogo."</span>
-```
-
-Pensamientos:
-
-```html
-<span class="jzf-think">Pensamiento.</span>
-```
-
-Diálogo de otro personaje (ámbar suave):
-
-```html
-<span class="jzf-other">"Diálogo."</span>
-```
-
-Radio de la centralita (con un piloto ámbar que parpadea):
-
-```html
-<div class="jzf-radio"><b>DISPATCH ·</b> Unidad 47, recogida en Oxford Street esquina con Crown. ¿Me copias?</div>
+[b]—Diálogo.[/b]</div></div>
 ```
 
 ---
 
-## Notas
+## Cómo usarla
 
-Si el foro sigue mostrando la versión antigua después de editar el CSS, purga la caché visitando: `https://purge.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@main/dtt/jozef-taxi.css`
+**Diálogos:** `[b]...[/b]`. Salen en neón con el color del grupo.
 
-Las fuentes (Mr Dafoe, Share Tech Mono y Cormorant Garamond) se cargan desde la primera línea del código del post. Si las quitas, el nombre sale en otra letra.
+**Color:** está al principio, en `--c:#7DAFB8` (Locals). Para otro personaje, cambia solo ese código por el color de su grupo.
+
+**Texto:** se puede escribir con saltos de línea normales entre párrafos. Lo que va pegado son las etiquetas del principio y del final; si metes saltos entre ellas, el foro los convierte en huecos en blanco.
+
+**Cabecera:** para cambiar el GIF, sustituye la URL dentro de `background-image:url('...')`.
