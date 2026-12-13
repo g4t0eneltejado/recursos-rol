@@ -4,7 +4,7 @@
 .government .jz{--c:var(--government)}.arts-and-sports .jz{--c:var(--arts-and-sports)}.law-and-order .jz{--c:var(--law-and-order)}.business .jz{--c:var(--business)}.medical .jz{--c:var(--medical)}.press-and-media .jz{--c:var(--press-and-media)}.academic .jz{--c:var(--academic)}.underworld .jz{--c:var(--underworld)}.locals .jz{--c:var(--locals)}.disappeared .jz{--c:var(--disappeared)}.PNJ .jz{--c:var(--PNJ)}
 .jz-h{height:190px;padding:56px 30px 0;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;background:center/cover;box-shadow:inset 0 -70px 50px #141218,inset 0 50px 40px #0008;font:58px/1.05 'Mr Dafoe',cursive;word-spacing:.25em;color:var(--c);text-shadow:0 0 6px var(--c),0 0 30px var(--c)}
 .jz-h.l{font-size:34px;text-shadow:0 0 5px var(--c),0 0 18px var(--c)}
-.jz-m{padding:12px 0 20px;text-align:center;font:11px 'Share Tech Mono',monospace;letter-spacing:3px;text-transform:uppercase;color:#8d8599}
+.jz-m{padding:12px 28px 20px;text-align:center;font:10.5px/1.7 'Share Tech Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:#8d8599}
 .jz-t{padding:0 32px}
 .jz b,.jz strong{color:var(--c);text-shadow:0 0 4px color-mix(in srgb,var(--c) 35%,transparent)}
 .jz-r{margin:10px 0;padding:8px 12px;border-left:2px solid var(--c);background:#1b1821;font:12px/1.5 'Share Tech Mono',monospace;text-align:left;animation:jzr 1.4s steps(2,start) infinite}
