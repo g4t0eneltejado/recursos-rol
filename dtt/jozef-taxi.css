@@ -1,0 +1,152 @@
+.a {
+    b: "c";
+}
+@import url('https://fonts.googleapis.com/css2?family=Mr+Dafoe&family=Share+Tech+Mono&display=swap');
+
+/* ============================================================
+JÓZEF "MIKE" RUTKOWSKI · Don't think twice
+Plantilla de post: póster de Drive + taxímetro + radio
+Se adapta al modo claro/oscuro del foro con sus variables.
+============================================================ */
+
+.jzf {
+  /* Colores propios: neón rosa y ámbar de taxímetro, mezclados con el color de texto del foro para que se lean en los dos modos. */
+--jzf-neon: #ff4fa3;
+  --jzf-amber: #e8a317;
+  --jzf-neon-txt: color-mix(in srgb, var(--jzf-neon) 72%, var(--color-text));
+  --jzf-amber-txt: color-mix(in srgb, var(--jzf-amber) 58%, var(--color-text));
+
+max-width: 560px;
+  margin: 10px auto;
+  background: var(--background-1);
+  color: var(--color-text);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+  font-size: 13px;
+  line-height: 1.75;
+  text-align: left;
+}
+
+/* ---------- 1. Cabecera de cine (formato panorámico) ---------- */
+.jzf-film {
+  position: relative;
+  height: 170px;
+  background-color: #000;
+  background-size: cover;
+  background-position: center;
+  border-top: 16px solid #000;
+  border-bottom: 16px solid #000;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 20px 8px;
+}
+.jzf-film::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,.65) 0%, rgba(0,0,0,0) 60%);
+  pointer-events: none;
+}
+.jzf-name {
+  position: relative;
+  z-index: 1;
+  font-family: 'Mr Dafoe', cursive;
+  font-size: 46px;
+  line-height: 1;
+  color: var(--jzf-neon);
+  text-shadow: 0 0 6px rgba(255, 79, 163, .55);
+}
+
+/* ---------- 2. Taxímetro (datos del tema) ---------- */
+.jzf-meter {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.jzf-meter > div {
+  background: var(--background-2);
+  padding: 8px 12px;
+  overflow-wrap: anywhere;
+}
+.jzf-meter b {
+  font-weight: normal;
+  color: var(--jzf-amber-txt);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-right: 6px;
+}
+
+/* ---------- 3. Cuerpo del post ---------- */
+.jzf-body {
+  padding: 18px 24px;
+  text-align: justify;
+}
+.jzf-body p { margin: 0 0 12px; }
+
+/* Diálogo de Mike */
+.jzf-say {
+  color: var(--jzf-neon-txt);
+  font-weight: bold;
+}
+/* Pensamientos */
+.jzf-think {
+  color: var(--color-subtitle);
+  font-style: italic;
+}
+/* Diálogo de otros personajes */
+.jzf-other {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* ---------- Radio de la centralita (opcional) ---------- */
+.jzf-radio {
+  margin: 14px 0;
+  padding: 8px 12px;
+  border-left: 3px solid var(--jzf-amber);
+  background: var(--background-2);
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.jzf-radio::before {
+  content: "● ";
+  color: var(--jzf-amber);
+  animation: jzf-blink 1.4s steps(2, start) infinite;
+}
+.jzf-radio b {
+  font-weight: normal;
+  color: var(--jzf-amber-txt);
+  letter-spacing: 1px;
+}
+@keyframes jzf-blink { to { visibility: hidden; } }
+
+/* ---------- Créditos finales ---------- */
+.jzf-credits {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 24px;
+  border-top: 1px solid var(--border-color);
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--color-subtitle);
+}
+.jzf-credits a { color: var(--accent); }
+
+/* ---------- Móvil ---------- */
+@media (max-width: 480px) {
+  .jzf-film { height: 120px; }
+  .jzf-name { font-size: 36px; }
+  .jzf-meter { grid-template-columns: 1fr; }
+  .jzf-body { padding: 14px 16px; }
+}
