@@ -30,7 +30,7 @@ Se pega dentro del texto del post:
 
 **Diálogos:** `[b]...[/b]`. Salen en el color del grupo con un brillo suave.
 
-**Color:** por defecto es `#7DAFB8` (Locals). Para otro personaje, añade el color de su grupo así: `<div class="jz" style="--c:#XXXXXX">`.
+**Color:** se pone solo con el color del grupo de quien publica (lo lee de la clase del grupo que el foro pone en cada mensaje: Locals, Arts and Sports, etc.). En la vista previa, donde no hay grupo, sale `#7DAFB8` (Locals). Si quieres forzar otro color, añádelo así: `<div class="jz" style="--c:#XXXXXX">`.
 
 **Radio:** la etiqueta *DISPATCH* se pone sola y el borde parpadea. Pégala sin saltos de línea justo antes ni justo después para que no deje huecos.
 
