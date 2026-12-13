@@ -21,5 +21,4 @@ para vaciar la caché de jsDelivr.
 - [`sempiternus/erik-diario-codigos.md`](sempiternus/erik-diario-codigos.md): códigos para copiar en el foro.
 
 ### Don't think twice
-- [`dtt/jozef-taxi.css`](dtt/jozef-taxi.css): plantilla de post de Józef "Mike" Rutkowski (estilo Drive + taxímetro + radio).
-- [`dtt/jozef-taxi-codigos.md`](dtt/jozef-taxi-codigos.md): códigos para copiar en el foro.
+- [`dtt/jozef-taxi-codigos.md`](dtt/jozef-taxi-codigos.md): plantilla única de post de Józef "Mike" Rutkowski (estilo Drive, con el CSS dentro).
