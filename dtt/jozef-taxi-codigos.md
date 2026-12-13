@@ -2,14 +2,14 @@
 
 Plantilla para el foro **Don't think twice**: créditos de apertura estilo *Drive*, con imagen de cabecera, título en neón, datos del tema en línea de taxímetro y mensajes de radiotaxi. Siempre oscura.
 
-CSS: [`dtt/jz.css`](jz.css), cargado desde jsDelivr con la versión fijada al commit `2fdab18` (así nunca sirve copias viejas de caché).
+CSS: [`dtt/jz.css`](jz.css), cargado desde jsDelivr con la versión fijada al commit `4ecb5ee` (así nunca sirve copias viejas de caché).
 
 ---
 
 ## Plantilla
 
 ```html
-<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@2fdab18/dtt/jz.css');</style><div class="jz"><div class="jz-h" style="background-image:url('https://yourimageshare.com/ib/BcMJxwRRvm.png')">Night Crawler</div><div class="jz-m">FECHA / HORA / LUGAR / con PERSONAJE</div><div class="jz-t">TEXTO DEL POST AQUÍ.
+<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@4ecb5ee/dtt/jz.css');</style><div class="jz"><div class="jz-h" style="background-image:url('https://yourimageshare.com/ib/BcMJxwRRvm.png')">Night Crawler</div><div class="jz-m">FECHA / HORA / LUGAR / con PERSONAJE</div><div class="jz-t">TEXTO DEL POST AQUÍ.
 
 [b]—Diálogo.[/b]</div></div>
 ```
@@ -44,4 +44,4 @@ Se pega dentro del texto del post:
 
 ## Si cambias el CSS
 
-Edita `dtt/jz.css` y copia el hash corto del nuevo commit (los 7 primeros caracteres). Cambia `@2fdab18` por ese hash en la línea del `@import`. Los posts antiguos seguirán con la versión anterior hasta que les cambies el hash.
+Edita `dtt/jz.css` y copia el hash corto del nuevo commit (los 7 primeros caracteres). Cambia `@4ecb5ee` por ese hash en la línea del `@import`. Los posts antiguos seguirán con la versión anterior hasta que les cambies el hash.
