@@ -1,5 +1,5 @@
 /* Józef "Mike" Rutkowski · Sunny Side Up · Don't think twice · code by g4t0 */
-@import url('https://fonts.googleapis.com/css2?family=Ultra&family=Courier+Prime:wght@400;700&family=Zilla+Slab:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ultra&family=Covered+By+Your+Grace&family=Courier+Prime:wght@400;700&family=Zilla+Slab:ital,wght@0,400;0,700;1,400&display=swap');
 .jd{--c:#7DAFB8;--d:color-mix(in srgb,var(--c) 48%,#0c2329);max-width:560px;margin:auto;padding-bottom:14px;overflow:hidden;background:#fdf3da!important;color:#3b2a22!important;font:400 15px/1.7 'Zilla Slab',serif!important;text-align:justify}
 .government .jd{--c:var(--government)}.arts-and-sports .jd{--c:var(--arts-and-sports)}.law-and-order .jd{--c:var(--law-and-order)}.business .jd{--c:var(--business)}.medical .jd{--c:var(--medical)}.press-and-media .jd{--c:var(--press-and-media)}.academic .jd{--c:var(--academic)}.underworld .jd{--c:var(--underworld)}.locals .jd{--c:var(--locals)}.disappeared .jd{--c:var(--disappeared)}.PNJ .jd{--c:var(--PNJ)}
 .jd-h{height:270px;padding:0 24px 14px;box-sizing:border-box;display:flex;align-items:flex-end;justify-content:center;text-align:center;position:relative;isolation:isolate;background:#f3bd45 center bottom/cover;font:46px/1 'Ultra',serif;color:#fff6df;text-shadow:2px 2px 0 #a8281a,4px 4px 0 #2a1a16}
@@ -10,15 +10,15 @@
 .jd-k{height:16px;background:repeating-conic-gradient(#2a1a16 0 25%,#fff6df 0 50%) 0 0/16px 16px}
 .jd-c{padding:26px 32px 0;text-align:center;font:24px/1.2 'Ultra',serif;color:#a8281a}
 .jd-c i{display:block;margin-bottom:8px;font:700 12px/1 'Courier Prime',monospace;letter-spacing:4px;text-transform:uppercase;color:#3b2a22}
-.jd-m{display:flex;margin:20px 32px 24px;border:solid #2f5a3c;border-width:2px 0;text-align:left;font:13px/1.35 'Courier Prime',monospace;color:#3b2a22}
+.jd-m{display:flex;margin:20px 32px 24px;border:solid #2f5a3c;border-width:2px 0;text-align:left;font:21px/1.05 'Covered By Your Grace',cursive;color:#23407e}
 .jd-m p{flex:1;margin:0;padding:8px 12px 9px;border-left:1px solid #2f5a3c66}
 .jd-m p:first-child{border:0}
 .jd-m i{display:block;margin-bottom:3px;font:700 10px/1.3 'Courier Prime',monospace;letter-spacing:2px;text-transform:uppercase;color:#2f5a3c}
 .jd-t{padding:0 32px}
 .jd b,.jd strong{color:var(--d);font-weight:700}
 .jd-s{height:4px;margin:24px auto;width:200px;background:repeating-linear-gradient(90deg,#e0a020 0 32px,#0000 32px 56px)}
-.jd-r{margin:16px auto;max-width:300px;padding:10px 16px 14px;background:#e3edd6;color:#26402f;font:13px/22px 'Courier Prime',monospace;text-align:left;transform:rotate(-1.2deg);box-shadow:0 2px 5px #3b2a2240}
+.jd-r{margin:16px auto;max-width:300px;padding:10px 16px 14px;background:#e3edd6;color:#23407e;font:22px/26px 'Covered By Your Grace',cursive;text-align:left;transform:rotate(-1.2deg);box-shadow:0 2px 5px #3b2a2240}
 .jd-r.x{background:#e3edd6 url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 88%22%3E%3Cg transform=%22rotate(24 32 44)%22 fill=%22none%22 stroke=%22%237d150e%22%3E%3Cellipse cx=%2231%22 cy=%2243%22 rx=%2225%22 ry=%2235%22 fill=%22%238e1b12%22 fill-opacity=%22.38%22 stroke=%22none%22/%3E%3Cg stroke-width=%222.3%22 stroke-dasharray=%2234 2 19 1.5 47 3%22%3E%3Cellipse cx=%2230.0%22 cy=%2240.0%22 rx=%223%22 ry=%224.1%22/%3E%3Cellipse cx=%2230.4%22 cy=%2240.9%22 rx=%227%22 ry=%229.7%22/%3E%3Cellipse cx=%2230.8%22 cy=%2241.8%22 rx=%2211%22 ry=%2215.2%22/%3E%3Cellipse cx=%2231.2%22 cy=%2242.7%22 rx=%2215%22 ry=%2220.7%22/%3E%3Cellipse cx=%2231.6%22 cy=%2243.6%22 rx=%2219%22 ry=%2226.2%22/%3E%3Cellipse cx=%2232.0%22 cy=%2244.5%22 rx=%2223%22 ry=%2231.7%22/%3E%3C/g%3E%3Cpath d=%22M10 58q20 14 42 2%22 stroke-width=%225%22 stroke-opacity=%22.45%22/%3E%3C/g%3E%3C/svg%3E") right 14px bottom 6px/50px no-repeat}
-.jd-r:before{content:'GUEST CHECK';display:block;border-bottom:2px solid #a8281a;margin-bottom:4px;font-weight:700;letter-spacing:3px;color:#a8281a}
+.jd-r:before{content:'GUEST CHECK';display:block;border-bottom:2px solid #a8281a;margin-bottom:4px;font:700 13px/22px 'Courier Prime',monospace;letter-spacing:3px;color:#a8281a}
 .jd:after{content:'code by g4t0';display:block;margin-top:24px;text-align:center;font:9px 'Courier Prime',monospace;letter-spacing:3px;color:#7d6450}
 @media(max-width:480px){.jd-h{font-size:36px;height:230px}.jd-m{margin:18px 20px;flex-direction:column}.jd-m p{padding:6px 0;border:0}.jd-m p+p{border-top:1px solid #2f5a3c66}.jd-t{padding:0 20px}}
