@@ -2,14 +2,14 @@
 
 Plantilla para el foro **Don't think twice**, para posts de día: foto con filtro cálido de película vieja, suelo de cuadros, rótulo de capítulo y comandas de diner. Pareja de día de la [plantilla de taxi](jozef-taxi-codigos.md).
 
-CSS: [`dtt/jd.css`](jd.css), cargado desde jsDelivr con la versión fijada al commit `ffc5b66`.
+CSS: [`dtt/jd.css`](jd.css), cargado desde jsDelivr con la versión fijada al commit `38b24fa`.
 
 ---
 
 ## Plantilla
 
 ```html
-<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@ffc5b66/dtt/jd.css');</style><div class="jd"><div class="jd-h" style="background-image:url('https://i.ibb.co/LdY2zN6D/desierto.png')">Sunny Side Up</div><div class="jd-k"></div><div class="jd-c"><i>Capítulo uno</i>TÍTULO DEL CAPÍTULO</div><div class="jd-m"><p><i>Fecha</i>DÍA</p><p><i>Hora</i>HORA</p><p style="flex:1.8"><i>Lugar</i>LUGAR</p></div><div class="jd-t">TEXTO DEL POST AQUÍ.
+<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@38b24fa/dtt/jd.css');</style><div class="jd"><div class="jd-h" style="background-image:url('https://i.ibb.co/LdY2zN6D/desierto.png')">Sunny Side Up</div><div class="jd-k"></div><div class="jd-c"><i>Capítulo uno</i>TÍTULO DEL CAPÍTULO</div><div class="jd-m"><p><i>Fecha</i>DÍA</p><p><i>Hora</i>HORA</p><p style="flex:1.8"><i>Lugar</i>LUGAR</p></div><div class="jd-t">TEXTO DEL POST AQUÍ.
 
 [b]—Diálogo.[/b]</div></div>
 ```
@@ -56,4 +56,4 @@ Se pegan dentro del texto del post, sin saltos de línea justo antes ni justo de
 
 ## Si cambias el CSS
 
-Edita `dtt/jd.css`, copia los 7 primeros caracteres del nuevo commit y cámbialos por `ffc5b66` en la línea del `@import`. Los posts antiguos siguen con su versión.
+Edita `dtt/jd.css`, copia los 7 primeros caracteres del nuevo commit y cámbialos por `38b24fa` en la línea del `@import`. Los posts antiguos siguen con su versión.
