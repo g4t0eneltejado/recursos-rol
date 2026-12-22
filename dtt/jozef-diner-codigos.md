@@ -48,7 +48,7 @@ Se pegan dentro del texto del post, sin saltos de línea justo antes ni justo de
 
 **Intensidad del filtro:** en `jd.css`, el `opacity` de `.jd-h:after` (`.2` casi natural, `.4` actual, `.7` muy amarillo).
 
-**Diálogos:** `[b]...[/b]`. Salen en el color del grupo, oscurecido para que se lea sobre crema. Para forzar otro color: `<div class="jd" style="--c:#XXXXXX">`.
+**Diálogos:** `[b]...[/b]`. Salen siempre en el rojo del título del capítulo (`#a8281a`), sea cual sea el grupo. Para usar otro color en un post: `<div class="jd" style="--d:#XXXXXX">`.
 
 **Créditos:** `code by g4t0` sale solo al final.
 
