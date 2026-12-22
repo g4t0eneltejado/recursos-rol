@@ -9,7 +9,7 @@ CSS: [`dtt/jd.css`](jd.css), cargado desde jsDelivr con la versión fijada al co
 ## Plantilla
 
 ```html
-<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@ffc5b66/dtt/jd.css');</style><div class="jd"><div class="jd-h" style="background-image:url('https://i.ibb.co/LdY2zN6D/desierto.png')">Sunny Side Up</div><div class="jd-k"></div><div class="jd-c"><i>Capítulo uno</i>TÍTULO DEL CAPÍTULO</div><div class="jd-m"><p><i>Fecha</i>DÍA, HORA</p><p><i>Lugar</i>LUGAR</p><p><i>Mesa para</i>Mike y Poppy</p></div><div class="jd-t">TEXTO DEL POST AQUÍ.
+<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@ffc5b66/dtt/jd.css');</style><div class="jd"><div class="jd-h" style="background-image:url('https://i.ibb.co/LdY2zN6D/desierto.png')">Sunny Side Up</div><div class="jd-k"></div><div class="jd-c"><i>Capítulo uno</i>TÍTULO DEL CAPÍTULO</div><div class="jd-m"><p><i>Fecha</i>DÍA</p><p><i>Hora</i>HORA</p><p style="flex:1.8"><i>Lugar</i>LUGAR</p></div><div class="jd-t">TEXTO DEL POST AQUÍ.
 
 [b]—Diálogo.[/b]</div></div>
 ```
