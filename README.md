@@ -22,3 +22,4 @@ para vaciar la caché de jsDelivr.
 
 ### Don't think twice
 - [`dtt/jozef-taxi-codigos.md`](dtt/jozef-taxi-codigos.md): plantilla única de post de Józef "Mike" Rutkowski (estilo Drive, con el CSS dentro).
+- [`dtt/jozef-diner-codigos.md`](dtt/jozef-diner-codigos.md): tablilla de día "Sunny Side Up" para Mike y Poppy (diner, western y Tarantino).
