@@ -21,8 +21,7 @@
 .pjf-mag .peg{position:absolute;right:1.800cqw;top:13.500cqw;width:12.500cqw;height:12.500cqw;display:grid;place-content:center;text-align:center;font:400 2.500cqw/1.050 "Anton",sans-serif;color:#fff;text-transform:uppercase;isolation:isolate;transform:rotate(10deg)}
 .pjf-mag .peg::before,.pjf-mag .peg::after{content:"";position:absolute;inset:1.600cqw;background:var(--n);z-index:-1}
 .pjf-mag .peg::after{transform:rotate(45deg)}
-/* lomo y brillo del papel */
-.pjf-mag .fl{position:absolute;inset:0;background:linear-gradient(90deg,#0005,#fff6 .800%,#0002 1.600%,#0000 4%,#0000 70%,#fff2 82%,#0000 94%)}
+.pjf-mag .fl{position:absolute;inset:0}
 /* flashes: cada <i> es un fotógrafo */
 .pjf-mag .fl i{position:absolute;width:34cqw;height:34cqw;margin:-17cqw;opacity:0;background:radial-gradient(closest-side,#fff 0 9%,#fffc 16%,#e6f6f966 38%,#fff0),linear-gradient(#fff0,#fff,#fff0) center/.500cqw 100% no-repeat,linear-gradient(90deg,#fff0,#fff,#fff0) center/100% .500cqw no-repeat}
 .pjf-mag .fl i:nth-child(1){left:36%;top:30%}.pjf-mag .fl i:nth-child(2){left:88%;top:62%}.pjf-mag .fl i:nth-child(3){left:12%;top:70%}.pjf-mag .fl i:nth-child(4){left:76%;top:16%}.pjf-mag .fl i:nth-child(5){left:42%;top:88%}.pjf-mag .fl i:nth-child(6){left:97%;top:28%}
