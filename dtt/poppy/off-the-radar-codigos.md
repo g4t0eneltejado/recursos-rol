@@ -9,7 +9,7 @@ CSS: [`off-the-radar.css`](off-the-radar.css), cargado desde jsDelivr con la ver
 Se pega tal cual en la firma del perfil, en una sola línea para que el foro no meta saltos.
 
 ```html
-<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@99eac81/dtt/poppy/off-the-radar.css');</style><div class="pjf pjf-mag pjf-fija"><div class="cab">Off the Radar</div><div class="tit"><b>Oops!</b><i>She did it again</i></div><div class="cod">No. 9438</div><div class="lat"><div><b>Bum cream</b>star tells all</div><div><b>Oskar</b>absent father</div></div><div class="peg">Leave<br>Poppy<br>alone!</div><div class="cut"></div><div class="fl"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@99eac81/dtt/poppy/off-the-radar.css');</style><div class="pjf pjf-mag pjf-fija"><div class="cab">Off the Radar</div><div class="tit"><b>Oops!</b><i>She did it again</i></div><div class="cod">No. 9438</div><div class="lat"><div><b>Behind bars</b>bum cream star</div><div><b>Oskar</b>absent father</div></div><div class="peg">Leave<br>Poppy<br>alone!</div><div class="cut"></div><div class="fl"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
 ```
 
 ## Qué se puede cambiar

@@ -28,7 +28,7 @@
 .pjf-fija .tit{top:15.600cqw;font-size:4.700cqw;display:flex}
 .pjf-fija .tit b{font-size:inherit;line-height:1;background:var(--c);padding:.600cqw 1.200cqw .800cqw}
 .pjf-fija .tit i{display:block;margin:0;padding:.600cqw 1.200cqw .800cqw}
-.pjf-fija .cut{position:absolute;left:9.700cqw;top:23cqw;width:32cqw;height:18.600cqw;background:url("tallado.svg") 0 0/100% 100%}
+.pjf-fija .cut{position:absolute;left:11.100cqw;top:23cqw;width:32cqw;height:18.600cqw;background:url("tallado.svg") 0 0/100% 100%}
 .pjf-fija .fl i{animation:pjf-foto2 9.900s ease-out infinite both!important}
 .pjf-fija .fl i:nth-child(1){animation-delay:5.200s!important}.pjf-fija .fl i:nth-child(2){animation-delay:5.600s!important}.pjf-fija .fl i:nth-child(3){animation-delay:6s!important}.pjf-fija .fl i:nth-child(4){animation-delay:6.400s!important}.pjf-fija .fl i:nth-child(5){animation-delay:7s!important}.pjf-fija .fl i:nth-child(6){animation-delay:7.700s!important}
 .pjf-fija::after{animation:pjf-pillada2 9.900s ease-out 5.100s infinite}
