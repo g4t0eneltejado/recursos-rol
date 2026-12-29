@@ -1,0 +1,42 @@
+/* Off the Radar · firma de Poppy Jones · g4t0 */
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/anton/400.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed/500.css");
+.pjf,.pjf *{box-sizing:border-box;margin:0;padding:0}
+.pjf{position:relative;width:500px;max-width:100%;height:280px;margin:0 auto;text-align:left;font:500 14px/1.1 "Barlow Condensed",sans-serif;letter-spacing:0;color:#111}
+.pjf b,.pjf i{font-weight:inherit;font-style:normal;color:inherit}
+
+/* Todo en cqw: escala entera como una imagen (1cqw = 6px a 600px) */
+.pjf-mag{--c:#7dafb8;--n:#121516;width:600px;height:auto;aspect-ratio:600/260;container-type:inline-size;overflow:hidden;background:#c9c9c9 url("portada.jpg") center/cover;box-shadow:0 2px 10px #0005;color:var(--n)}
+.pjf-mag .cab{position:absolute;inset:0 0 auto;height:14.200cqw;background:var(--c);font:400 15.700cqw/14.600cqw "Anton",sans-serif;text-align:center;white-space:nowrap;text-transform:uppercase}
+.pjf-mag .cab::after{content:"";position:absolute;inset:0;height:15.830cqw;background:url("cabeza.webp") 0 0/100% 100%}
+.pjf-mag .tit{position:absolute;left:2.500cqw;top:15.200cqw;font:400 4.900cqw/1 "Anton",sans-serif;text-transform:uppercase;white-space:nowrap}
+.pjf-mag .tit b{font-size:8cqw;line-height:1.080;vertical-align:middle}
+.pjf-mag .tit i{display:table;background:var(--n);color:#fff;padding:.500cqw 1.200cqw .700cqw;margin-top:.500cqw}
+.pjf-mag .sub{position:absolute;left:12.500cqw;bottom:1.500cqw;width:25cqw;font-size:2.800cqw;line-height:1.050}
+.pjf-mag .sub b,.pjf-mag .lat b{display:block;font:400 3.200cqw/1.150 "Anton",sans-serif;text-transform:uppercase}
+.pjf-mag .cod{position:absolute;left:2.500cqw;bottom:1.700cqw;width:8.500cqw;height:7cqw;background:#fff;padding-top:4.700cqw;font-size:2.100cqw;line-height:1;text-align:center}
+.pjf-mag .cod::before{content:"";position:absolute;inset:.700cqw .800cqw 2.600cqw;background:repeating-linear-gradient(90deg,#111 0 .200cqw,#fff 0 .450cqw,#111 0 .850cqw,#fff 0 1.050cqw,#111 0 1.200cqw,#fff 0 1.500cqw)}
+.pjf-mag .lat{position:absolute;right:1.800cqw;bottom:1.700cqw;padding:.700cqw 1.200cqw;background:#e6e8e8;text-align:center;font-size:2.700cqw;line-height:1.050}
+.pjf-mag .lat p+p{margin-top:.900cqw}
+.pjf-mag .peg{position:absolute;right:1.800cqw;top:13.500cqw;width:12.500cqw;height:12.500cqw;display:grid;place-content:center;text-align:center;font:400 2.500cqw/1.050 "Anton",sans-serif;color:#fff;text-transform:uppercase;isolation:isolate;transform:rotate(10deg)}
+.pjf-mag .peg::before,.pjf-mag .peg::after{content:"";position:absolute;inset:1.600cqw;background:var(--n);z-index:-1}
+.pjf-mag .peg::after{transform:rotate(45deg)}
+/* lomo y brillo del papel */
+.pjf-mag .fl{position:absolute;inset:0;background:linear-gradient(90deg,#0005,#fff6 .800%,#0002 1.600%,#0000 4%,#0000 70%,#fff2 82%,#0000 94%)}
+/* flashes: cada <i> es un fotógrafo */
+.pjf-mag .fl i{position:absolute;width:34cqw;height:34cqw;margin:-17cqw;opacity:0;background:radial-gradient(closest-side,#fff 0 9%,#fffc 16%,#e6f6f966 38%,#fff0),linear-gradient(#fff0,#fff,#fff0) center/.500cqw 100% no-repeat,linear-gradient(90deg,#fff0,#fff,#fff0) center/100% .500cqw no-repeat}
+.pjf-mag .fl i:nth-child(1){left:36%;top:30%}.pjf-mag .fl i:nth-child(2){left:88%;top:62%}.pjf-mag .fl i:nth-child(3){left:12%;top:70%}.pjf-mag .fl i:nth-child(4){left:76%;top:16%}.pjf-mag .fl i:nth-child(5){left:42%;top:88%}.pjf-mag .fl i:nth-child(6){left:97%;top:28%}
+
+.pjf-mag::after{content:"";position:absolute;inset:0;z-index:3;background:#fff;opacity:0;pointer-events:none}
+/* Tallado y flashes: bucle de 14 s (las letras acaban a los 5,7 s y saltan los flashes) */
+.pjf-fija .tit{top:15.600cqw;font-size:4.700cqw;display:flex}
+.pjf-fija .tit b{font-size:inherit;line-height:1;background:var(--c);padding:.600cqw 1.200cqw .800cqw}
+.pjf-fija .tit i{display:block;margin:0;padding:.600cqw 1.200cqw .800cqw}
+/* 400 unidades del SVG = 39cqw */
+.pjf-fija .cut{position:absolute;left:2.500cqw;top:9.800cqw;width:50.700cqw;height:25.350cqw;background:url("tallado.svg") 0 0/100% 100%}
+.pjf-fija .fl i{animation:pjf-foto2 14s ease-out infinite both!important}
+.pjf-fija .fl i:nth-child(1){animation-delay:5.700s!important}.pjf-fija .fl i:nth-child(2){animation-delay:6.100s!important}.pjf-fija .fl i:nth-child(3){animation-delay:6.500s!important}.pjf-fija .fl i:nth-child(4){animation-delay:6.900s!important}.pjf-fija .fl i:nth-child(5){animation-delay:7.500s!important}.pjf-fija .fl i:nth-child(6){animation-delay:8.200s!important}
+.pjf-fija::after{animation:pjf-pillada2 14s ease-out 5.500s infinite}
+@keyframes pjf-foto2{0%{opacity:0;transform:scale(.3)}.6%{opacity:1;transform:scale(1)}3.500%,100%{opacity:0;transform:scale(1.15)}}
+@keyframes pjf-pillada2{0%{opacity:0}1%{opacity:.75}4.500%{opacity:0}6%{opacity:.35}9%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.pjf::after,.pjf-fija .fl i:nth-child(n){animation:none!important}}
