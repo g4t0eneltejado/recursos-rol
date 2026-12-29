@@ -17,6 +17,7 @@ Se pega tal cual en la firma del perfil, en una sola línea para que el foro no 
 - **Textos:** están todos en el código de arriba.
 - **Foto:** `portada.jpg` (foto y pared, 1200×520) y `cabeza.webp` (la cabeza recortada, que tapa las letras de la cabecera). Si se cambia una, hay que cambiar la otra.
 - **Letras talladas:** `tallado.svg`.
+- **Pegatina:** `pegatina.svg`.
 - **Color:** `--c` en `.pjf-mag`, ahora `#7dafb8`.
 
 Si se cambia el CSS o alguna imagen, hay que poner el commit nuevo en el enlace del código.

@@ -12,14 +12,12 @@
 .pjf-mag .tit{position:absolute;left:2.500cqw;top:15.200cqw;font:400 4.900cqw/1 "Anton",sans-serif;text-transform:uppercase;white-space:nowrap}
 .pjf-mag .tit b{font-size:8cqw;line-height:1.080;vertical-align:middle}
 .pjf-mag .tit i{display:table;background:var(--n);color:#fff;padding:.500cqw 1.200cqw .700cqw;margin-top:.500cqw}
-.pjf-mag .lat b{display:block;font:400 3.200cqw/1.150 "Anton",sans-serif;text-transform:uppercase}
+.pjf-mag .lat b{display:block;font:400 3cqw/1.150 "Anton",sans-serif;text-transform:uppercase}
 .pjf-mag .cod{position:absolute;left:2.500cqw;top:23cqw;bottom:1.700cqw;width:6cqw;background:#fff;padding-left:3.700cqw;font-size:2.100cqw;line-height:1;text-align:center;writing-mode:vertical-rl}
 .pjf-mag .cod::before{content:"";position:absolute;inset:.800cqw 2.500cqw .800cqw .700cqw;background:repeating-linear-gradient(#111 0 .200cqw,#fff 0 .450cqw,#111 0 .850cqw,#fff 0 1.050cqw,#111 0 1.200cqw,#fff 0 1.500cqw)}
-.pjf-mag .lat{position:absolute;right:1.800cqw;bottom:1.700cqw;padding:.700cqw 1.200cqw;background:#e6e8e8;text-align:center;font-size:2.700cqw;line-height:1.050}
-.pjf-mag .lat div+div{margin-top:.900cqw}
-.pjf-mag .peg{position:absolute;right:1.800cqw;top:13.500cqw;width:12.500cqw;height:12.500cqw;display:grid;place-content:center;text-align:center;font:400 2.500cqw/1.050 "Anton",sans-serif;color:#fff;text-transform:uppercase;isolation:isolate;transform:rotate(10deg)}
-.pjf-mag .peg::before,.pjf-mag .peg::after{content:"";position:absolute;inset:1.600cqw;background:var(--n);z-index:-1}
-.pjf-mag .peg::after{transform:rotate(45deg)}
+.pjf-mag .lat{position:absolute;right:1.800cqw;bottom:1.700cqw;padding:.600cqw 1.100cqw .800cqw;background:#e6e8e8;text-align:center;font-size:2.500cqw;line-height:1}
+.pjf-mag .lat div+div{margin-top:.600cqw}
+.pjf-mag .peg{position:absolute;right:1.200cqw;top:10.300cqw;width:15.500cqw;height:15.500cqw;padding:0 .900cqw .900cqw 0;display:grid;place-content:center;text-align:center;font:400 2.350cqw/1.080 "Anton",sans-serif;color:#fff;text-transform:uppercase;background:url("pegatina.svg") center/100% 100%;transform:rotate(9deg)}
 .pjf-mag .fl{position:absolute;inset:0}
 /* flashes: cada <i> es un fotógrafo */
 .pjf-mag .fl i{position:absolute;width:34cqw;height:34cqw;margin:-17cqw;opacity:0;background:radial-gradient(closest-side,#fff 0 9%,#fffc 16%,#e6f6f966 38%,#fff0),linear-gradient(#fff0,#fff,#fff0) center/.500cqw 100% no-repeat,linear-gradient(90deg,#fff0,#fff,#fff0) center/100% .500cqw no-repeat}
