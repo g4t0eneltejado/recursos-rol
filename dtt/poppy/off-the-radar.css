@@ -24,14 +24,14 @@
 .pjf-mag .fl i:nth-child(1){left:36%;top:30%}.pjf-mag .fl i:nth-child(2){left:88%;top:62%}.pjf-mag .fl i:nth-child(3){left:12%;top:70%}.pjf-mag .fl i:nth-child(4){left:76%;top:16%}.pjf-mag .fl i:nth-child(5){left:42%;top:88%}.pjf-mag .fl i:nth-child(6){left:97%;top:28%}
 
 .pjf-mag::after{content:"";position:absolute;inset:0;z-index:3;background:#fff;opacity:0;pointer-events:none}
-/* Tallado y flashes: bucle de 14 s (las letras acaban a los 5,7 s y saltan los flashes) */
+/* Tallado y flashes: bucle de 9,9 s, igual que en tallado.svg. Letras 0,3-5 s, flashes 5,1-8,2 s, 2 s de pausa y vuelta a empezar */
 .pjf-fija .tit{top:15.600cqw;font-size:4.700cqw;display:flex}
 .pjf-fija .tit b{font-size:inherit;line-height:1;background:var(--c);padding:.600cqw 1.200cqw .800cqw}
 .pjf-fija .tit i{display:block;margin:0;padding:.600cqw 1.200cqw .800cqw}
 .pjf-fija .cut{position:absolute;left:9.700cqw;top:23cqw;width:32cqw;height:18.600cqw;background:url("tallado.svg") 0 0/100% 100%}
-.pjf-fija .fl i{animation:pjf-foto2 14s ease-out infinite both!important}
-.pjf-fija .fl i:nth-child(1){animation-delay:5.700s!important}.pjf-fija .fl i:nth-child(2){animation-delay:6.100s!important}.pjf-fija .fl i:nth-child(3){animation-delay:6.500s!important}.pjf-fija .fl i:nth-child(4){animation-delay:6.900s!important}.pjf-fija .fl i:nth-child(5){animation-delay:7.500s!important}.pjf-fija .fl i:nth-child(6){animation-delay:8.200s!important}
-.pjf-fija::after{animation:pjf-pillada2 14s ease-out 5.500s infinite}
-@keyframes pjf-foto2{0%{opacity:0;transform:scale(.3)}.6%{opacity:1;transform:scale(1)}3.500%,100%{opacity:0;transform:scale(1.15)}}
-@keyframes pjf-pillada2{0%{opacity:0}1%{opacity:.75}4.500%{opacity:0}6%{opacity:.35}9%,100%{opacity:0}}
+.pjf-fija .fl i{animation:pjf-foto2 9.900s ease-out infinite both!important}
+.pjf-fija .fl i:nth-child(1){animation-delay:5.200s!important}.pjf-fija .fl i:nth-child(2){animation-delay:5.600s!important}.pjf-fija .fl i:nth-child(3){animation-delay:6s!important}.pjf-fija .fl i:nth-child(4){animation-delay:6.400s!important}.pjf-fija .fl i:nth-child(5){animation-delay:7s!important}.pjf-fija .fl i:nth-child(6){animation-delay:7.700s!important}
+.pjf-fija::after{animation:pjf-pillada2 9.900s ease-out 5.100s infinite}
+@keyframes pjf-foto2{0%{opacity:0;transform:scale(.3)}.9%{opacity:1;transform:scale(1)}5%,100%{opacity:0;transform:scale(1.15)}}
+@keyframes pjf-pillada2{0%{opacity:0}1.400%{opacity:.75}6.500%{opacity:0}8.700%{opacity:.35}13%,100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.pjf::after,.pjf-fija .fl i:nth-child(n){animation:none!important}}
