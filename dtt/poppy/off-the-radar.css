@@ -12,10 +12,9 @@
 .pjf-mag .tit{position:absolute;left:2.500cqw;top:15.200cqw;font:400 4.900cqw/1 "Anton",sans-serif;text-transform:uppercase;white-space:nowrap}
 .pjf-mag .tit b{font-size:8cqw;line-height:1.080;vertical-align:middle}
 .pjf-mag .tit i{display:table;background:var(--n);color:#fff;padding:.500cqw 1.200cqw .700cqw;margin-top:.500cqw}
-.pjf-mag .sub{position:absolute;left:12.500cqw;bottom:1.500cqw;width:25cqw;font-size:2.800cqw;line-height:1.050}
-.pjf-mag .sub b,.pjf-mag .lat b{display:block;font:400 3.200cqw/1.150 "Anton",sans-serif;text-transform:uppercase}
-.pjf-mag .cod{position:absolute;left:2.500cqw;bottom:1.700cqw;width:8.500cqw;height:7cqw;background:#fff;padding-top:4.700cqw;font-size:2.100cqw;line-height:1;text-align:center}
-.pjf-mag .cod::before{content:"";position:absolute;inset:.700cqw .800cqw 2.600cqw;background:repeating-linear-gradient(90deg,#111 0 .200cqw,#fff 0 .450cqw,#111 0 .850cqw,#fff 0 1.050cqw,#111 0 1.200cqw,#fff 0 1.500cqw)}
+.pjf-mag .lat b{display:block;font:400 3.200cqw/1.150 "Anton",sans-serif;text-transform:uppercase}
+.pjf-mag .cod{position:absolute;left:2.500cqw;top:23cqw;bottom:1.700cqw;width:6cqw;background:#fff;padding-left:3.700cqw;font-size:2.100cqw;line-height:1;text-align:center;writing-mode:vertical-rl}
+.pjf-mag .cod::before{content:"";position:absolute;inset:.800cqw 2.500cqw .800cqw .700cqw;background:repeating-linear-gradient(#111 0 .200cqw,#fff 0 .450cqw,#111 0 .850cqw,#fff 0 1.050cqw,#111 0 1.200cqw,#fff 0 1.500cqw)}
 .pjf-mag .lat{position:absolute;right:1.800cqw;bottom:1.700cqw;padding:.700cqw 1.200cqw;background:#e6e8e8;text-align:center;font-size:2.700cqw;line-height:1.050}
 .pjf-mag .lat div+div{margin-top:.900cqw}
 .pjf-mag .peg{position:absolute;right:1.800cqw;top:13.500cqw;width:12.500cqw;height:12.500cqw;display:grid;place-content:center;text-align:center;font:400 2.500cqw/1.050 "Anton",sans-serif;color:#fff;text-transform:uppercase;isolation:isolate;transform:rotate(10deg)}
@@ -31,8 +30,7 @@
 .pjf-fija .tit{top:15.600cqw;font-size:4.700cqw;display:flex}
 .pjf-fija .tit b{font-size:inherit;line-height:1;background:var(--c);padding:.600cqw 1.200cqw .800cqw}
 .pjf-fija .tit i{display:block;margin:0;padding:.600cqw 1.200cqw .800cqw}
-/* 400 unidades del SVG = 39cqw */
-.pjf-fija .cut{position:absolute;left:2.500cqw;top:9.800cqw;width:50.700cqw;height:25.350cqw;background:url("tallado.svg") 0 0/100% 100%}
+.pjf-fija .cut{position:absolute;left:9.700cqw;top:23cqw;width:32cqw;height:18.600cqw;background:url("tallado.svg") 0 0/100% 100%}
 .pjf-fija .fl i{animation:pjf-foto2 14s ease-out infinite both!important}
 .pjf-fija .fl i:nth-child(1){animation-delay:5.700s!important}.pjf-fija .fl i:nth-child(2){animation-delay:6.100s!important}.pjf-fija .fl i:nth-child(3){animation-delay:6.500s!important}.pjf-fija .fl i:nth-child(4){animation-delay:6.900s!important}.pjf-fija .fl i:nth-child(5){animation-delay:7.500s!important}.pjf-fija .fl i:nth-child(6){animation-delay:8.200s!important}
 .pjf-fija::after{animation:pjf-pillada2 14s ease-out 5.500s infinite}
