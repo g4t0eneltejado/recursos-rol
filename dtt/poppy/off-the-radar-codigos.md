@@ -2,14 +2,14 @@
 
 Firma para el foro **Don't think twice**: portada de revista con la foto policial, un *CUNT* que se talla solo y flashes de paparazzi. Mide 600×260 y encoge entera en pantallas estrechas.
 
-CSS: [`off-the-radar.css`](off-the-radar.css), cargado desde jsDelivr con la versión fijada al commit `5e3f96d`.
+CSS: [`off-the-radar.css`](off-the-radar.css), cargado desde jsDelivr con la versión fijada al commit `44acd7d`.
 
 ## Código
 
 Se pega tal cual en la firma del perfil, en una sola línea para que el foro no meta saltos.
 
 ```html
-<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@5e3f96d/dtt/poppy/off-the-radar.css');</style><div class="pjf pjf-mag pjf-fija"><div class="cab">Off the Radar</div><div class="tit"><b>Oops!</b><i>She did it again</i></div><div class="cod">No. 9438</div><div class="lat"><div><b>Bum cream</b>star tells all</div><div><b>Oskar</b>absent father</div></div><div class="peg">Leave<br>Poppy<br>alone!</div><div class="cut"></div><div class="fl"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<style>@import url('https://cdn.jsdelivr.net/gh/g4t0eneltejado/recursos-rol@44acd7d/dtt/poppy/off-the-radar.css');</style><div class="pjf pjf-mag pjf-fija"><div class="cab">Off the Radar</div><div class="tit"><b>Oops!</b><i>She did it again</i></div><div class="cod">No. 9438</div><div class="lat"><div><b>Bum cream</b>star tells all</div><div><b>Oskar</b>absent father</div></div><div class="peg">Leave<br>Poppy<br>alone!</div><div class="cut"></div><div class="fl"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
 ```
 
 ## Qué se puede cambiar
