@@ -17,7 +17,8 @@
 .pjf-mag .cod::before{content:"";position:absolute;inset:.800cqw 2.500cqw .800cqw .700cqw;background:repeating-linear-gradient(#111 0 .200cqw,#fff 0 .450cqw,#111 0 .850cqw,#fff 0 1.050cqw,#111 0 1.200cqw,#fff 0 1.500cqw)}
 .pjf-mag .lat{position:absolute;right:1.800cqw;bottom:1.700cqw;padding:.600cqw 1.100cqw .800cqw;background:#e6e8e8;text-align:center;font-size:2.500cqw;line-height:1}
 .pjf-mag .lat div+div{margin-top:.600cqw}
-.pjf-mag .peg{position:absolute;right:1.200cqw;top:10.300cqw;width:15.500cqw;height:15.500cqw;padding:0 .900cqw .900cqw 0;display:grid;place-content:center;text-align:center;font:400 2.350cqw/1.080 "Anton",sans-serif;color:#fff;text-transform:uppercase;background:url("pegatina.svg") center/100% 100%;transform:rotate(9deg)}
+.pjf-mag .peg{position:absolute;right:1.200cqw;top:8.300cqw;width:17.500cqw;height:17.500cqw;display:grid;place-content:center;text-align:center;font:400 2.900cqw/1.120 "Anton",sans-serif;color:#fff;text-transform:uppercase;background:url("pegatina.svg") center/100% 100%;transform:rotate(-8deg)}
+.pjf-mag .peg b{display:block;color:var(--c);font-size:3.350cqw;line-height:1.100}
 .pjf-mag .fl{position:absolute;inset:0}
 /* flashes: cada <i> es un fotógrafo */
 .pjf-mag .fl i{position:absolute;width:34cqw;height:34cqw;margin:-17cqw;opacity:0;background:radial-gradient(closest-side,#fff 0 9%,#fffc 16%,#e6f6f966 38%,#fff0),linear-gradient(#fff0,#fff,#fff0) center/.500cqw 100% no-repeat,linear-gradient(90deg,#fff0,#fff,#fff0) center/100% .500cqw no-repeat}
@@ -32,6 +33,8 @@
 .pjf-fija .fl i{animation:pjf-foto2 9.900s ease-out infinite both!important}
 .pjf-fija .fl i:nth-child(1){animation-delay:5.200s!important}.pjf-fija .fl i:nth-child(2){animation-delay:5.600s!important}.pjf-fija .fl i:nth-child(3){animation-delay:6s!important}.pjf-fija .fl i:nth-child(4){animation-delay:6.400s!important}.pjf-fija .fl i:nth-child(5){animation-delay:7s!important}.pjf-fija .fl i:nth-child(6){animation-delay:7.700s!important}
 .pjf-fija::after{animation:pjf-pillada2 9.900s ease-out 5.100s infinite}
+.pjf-fija .peg{animation:pjf-latido 9.900s ease-out 5.100s infinite}
+@keyframes pjf-latido{0%,14%,100%{transform:rotate(-8deg)}2%{transform:rotate(-4deg) scale(1.12)}6%{transform:rotate(-9deg) scale(.98)}9%{transform:rotate(-6deg) scale(1.06)}}
 @keyframes pjf-foto2{0%{opacity:0;transform:scale(.3)}.9%{opacity:1;transform:scale(1)}5%,100%{opacity:0;transform:scale(1.15)}}
 @keyframes pjf-pillada2{0%{opacity:0}1.400%{opacity:.75}6.500%{opacity:0}8.700%{opacity:.35}13%,100%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.pjf::after,.pjf-fija .fl i:nth-child(n){animation:none!important}}
+@media(prefers-reduced-motion:reduce){.pjf::after,.pjf-fija .peg,.pjf-fija .fl i:nth-child(n){animation:none!important}}
