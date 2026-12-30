@@ -7,6 +7,8 @@
 .jz-m{padding:12px 28px 20px;text-align:center;font:10.5px/1.7 'Share Tech Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:#8d8599}
 .jz-t{padding:0 32px}
 .jz b,.jz strong{color:var(--c);text-shadow:0 0 4px color-mix(in srgb,var(--c) 35%,transparent)}
+.jz .jz-t blockquote{margin:14px 0;padding:14px 18px;border:0;border-left:2px solid var(--c);border-radius:0;background:#1b1821;color:#cfc9d6;box-shadow:none}
+.jz .jz-t blockquote>div{margin:0;padding:0;border:0;background:none;color:inherit}
 .jz-r{margin:10px 0;padding:8px 12px;border-left:2px solid var(--c);background:#1b1821;font:12px/1.5 'Share Tech Mono',monospace;text-align:left;animation:jzr 1.4s steps(2,start) infinite}
 .jz-r:before{content:'DISPATCH \2301  ';color:var(--c)}
 @keyframes jzr{to{border-color:transparent}}
