@@ -2,23 +2,23 @@
 @import url('https://cdn.jsdelivr.net/npm/@fontsource/mr-dafoe/400.css');
 @import url('https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed/500.css');
 .jzh,.jzh *{box-sizing:border-box;margin:0;padding:0}
-.jzh{--c:#7dd3e6;position:relative;width:600PX;max-width:100%;aspect-ratio:600/260;container-type:inline-size;margin:0 auto;overflow:hidden;background:#05090d;color:#eef8fa}
-.jzh::after{content:'';position:absolute;inset:0;border:1PX solid #3f6b77;pointer-events:none}
+.jzh{--c:#b4c9ce;position:relative;width:600PX;max-width:100%;aspect-ratio:600/260;container-type:inline-size;margin:0 auto;overflow:hidden;background:#070808;color:#f1f5f6}
+.jzh::after{content:'';position:absolute;inset:0;border:1PX solid #4c5759;pointer-events:none}
 .jzh div{position:absolute}
 .jzh img{display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover}
 .jzh .bg{inset:0}
 .jzh .bg img{filter:grayscale(.85) contrast(1.25) brightness(.95)}
-.jzh .az{inset:0;background:linear-gradient(90deg,var(--c),#3b7f95 50%,var(--c));mix-blend-mode:color;opacity:.85}
-.jzh .so{inset:0;background:linear-gradient(90deg,#05090d 0,#05090dd9 22%,#05090d00 40% 60%,#05090dd9 78%,#05090d),linear-gradient(0deg,#05090dcc,#05090d00 35%)}
-.jzh .ha{left:18.333cqw;right:18.333cqw;top:-6.667cqw;height:43.333cqw;background:radial-gradient(closest-side,#7dd3e680,#7dd3e624 55%,#7dd3e600);mix-blend-mode:screen;animation:jzhl 8s linear infinite}
-.jzh .ti,.jzh .rf{left:0;right:0;text-align:center;white-space:nowrap;font:400 9.333cqw/10.667cqw 'Mr Dafoe',cursive;color:#fff;text-shadow:0 0 0.833cqw var(--c),0 0 2.333cqw #7dd3e6cc,0 0 5.667cqw #7dd3e699}
+.jzh .az{inset:0;background:#64868f;mix-blend-mode:color}
+.jzh .so{inset:0;background:linear-gradient(90deg,#070808 0,#070808d9 22%,#07080800 40% 60%,#070808d9 78%,#070808),linear-gradient(0deg,#070808cc,#07080800 35%)}
+.jzh .ha{left:18.333cqw;right:18.333cqw;top:-6.667cqw;height:43.333cqw;background:radial-gradient(closest-side,#c1cfd280,#c1cfd224 55%,#c1cfd200);mix-blend-mode:screen;animation:jzhl 8s linear infinite}
+.jzh .ti,.jzh .rf{left:0;right:0;text-align:center;white-space:nowrap;font:400 9.333cqw/10.667cqw 'Mr Dafoe',cursive;color:#fff;text-shadow:0 0 0.833cqw var(--c),0 0 2.333cqw #c1cfd2cc,0 0 5.667cqw #c1cfd299}
 .jzh .ti{top:5.667cqw}
 .jzh .rf{top:23cqw;color:var(--c);transform:scaleY(-.75);filter:blur(0.5cqw);opacity:.45;mix-blend-mode:screen}
 .jzh i{font-style:normal;animation:jzhf 8s linear infinite}
-.jzh .su{left:0;right:0;top:15.167cqw;text-align:center;font:500 2.333cqw/3cqw 'Barlow Condensed',sans-serif;letter-spacing:0.5cqw;text-indent:0.5cqw;text-transform:uppercase;color:#d5f1f7;text-shadow:0 0 1cqw #05090d,0 0 1.667cqw var(--c)}
-.jzh .g{overflow:hidden;border:0.25cqw solid #c5edf5;box-shadow:0 0 0.833cqw var(--c),0 0 2.667cqw #7dd3e6a6}
+.jzh .su{left:0;right:0;top:15.167cqw;text-align:center;font:500 2.333cqw/3cqw 'Barlow Condensed',sans-serif;letter-spacing:0.5cqw;text-indent:0.5cqw;text-transform:uppercase;color:#e3eaec;text-shadow:0 0 1cqw #070808,0 0 1.667cqw var(--c)}
+.jzh .g{overflow:hidden;border:0.25cqw solid #e9f0f2;box-shadow:0 0 0.833cqw var(--c),0 0 2.667cqw #c1cfd2a6}
 .jzh .g img{filter:grayscale(1) contrast(1.15) brightness(1.1)}
-.jzh .g::after{content:'';position:absolute;inset:0;background:var(--c);mix-blend-mode:color;opacity:.6}
+.jzh .g::after{content:'';position:absolute;inset:0;background:#64868f;mix-blend-mode:color;opacity:.9}
 .jzh .g1{left:3cqw;top:3cqw;width:23cqw;height:23cqw}
 .jzh .g2{left:3cqw;top:27.667cqw;width:7.667cqw;height:12.667cqw}
 .jzh .g3{right:3cqw;top:3cqw;width:7.667cqw;height:12.667cqw}
@@ -27,7 +27,7 @@
 .jzh .g3 img{object-position:70% 22%}
 .jzh .g2 img{object-position:64% 50%;filter:grayscale(1) contrast(1.05) brightness(1.3)}
 .jzh .g4 img{object-position:72% 40%}
-.jzh .t1,.jzh .t2{width:14cqw;height:12.667cqw;display:flex;flex-direction:column;justify-content:space-between;white-space:nowrap;font:500 2cqw/.7 'Barlow Condensed',sans-serif;letter-spacing:0;text-align:left;color:#b5dfe9;text-shadow:0 0.167cqw 0.667cqw #000}
+.jzh .t1,.jzh .t2{width:14cqw;height:12.667cqw;display:flex;flex-direction:column;justify-content:space-between;white-space:nowrap;font:500 2cqw/.7 'Barlow Condensed',sans-serif;letter-spacing:0;text-align:left;color:#bfd0d4;text-shadow:0 0.167cqw 0.667cqw #000}
 .jzh .t1 span,.jzh .t2 span{display:block;line-height:.7;position:relative;top:-.05em}
 .jzh .t1{left:12cqw;top:27.667cqw}
 .jzh .t2{right:12cqw;top:3cqw}
